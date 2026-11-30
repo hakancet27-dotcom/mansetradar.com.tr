@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T18:36:47.010Z",
+  "updatedAt": "2026-11-30T01:51:49.883Z",
   "source": "Maçkolik arşiv/HTML scrape/football-data.org/Wikipedia/API-FOOTBALL/TheSportsDB",
   "defaultLeagueId": "super-lig",
   "leagues": [
     {
       "id": "super-lig",
       "name": "Süper Lig",
-      "updatedAt": "2026-11-29T18:36:47.010Z",
+      "updatedAt": "2026-11-30T01:51:49.883Z",
       "source": "TFF / Resmi Canlı Veri",
       "table": [
         {
@@ -269,7 +269,7 @@
     {
       "id": "premier-league",
       "name": "Premier League",
-      "updatedAt": "2026-11-29T18:36:47.010Z",
+      "updatedAt": "2026-11-30T01:51:49.883Z",
       "source": "Premier League Resmi Veri",
       "table": [
         {
@@ -560,7 +560,7 @@
     {
       "id": "la-liga",
       "name": "La Liga",
-      "updatedAt": "2026-11-29T18:36:47.010Z",
+      "updatedAt": "2026-11-30T01:51:49.883Z",
       "source": "La Liga Resmi Veri",
       "table": [
         {
@@ -621,20 +621,34 @@
         },
         {
           "position": 5,
-          "team": "Real Sociedad",
-          "played": 13,
-          "won": 7,
-          "draw": 1,
-          "lost": 5,
-          "goalsFor": 23,
-          "goalsAgainst": 23,
+          "team": "Sevilla",
+          "played": 14,
+          "won": 6,
+          "draw": 4,
+          "lost": 4,
+          "goalsFor": 22,
+          "goalsAgainst": 22,
           "points": 22,
           "goalDifference": 0,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "form": []
         },
         {
           "position": 6,
+          "team": "Real Sociedad",
+          "played": 14,
+          "won": 7,
+          "draw": 1,
+          "lost": 6,
+          "goalsFor": 25,
+          "goalsAgainst": 27,
+          "points": 22,
+          "goalDifference": -2,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "form": []
+        },
+        {
+          "position": 7,
           "team": "Racing Santander",
           "played": 14,
           "won": 6,
@@ -648,7 +662,7 @@
           "form": []
         },
         {
-          "position": 7,
+          "position": 8,
           "team": "Athletic Club",
           "played": 13,
           "won": 5,
@@ -662,7 +676,7 @@
           "form": []
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "Alavés",
           "played": 14,
           "won": 5,
@@ -676,21 +690,21 @@
           "form": []
         },
         {
-          "position": 9,
-          "team": "Sevilla",
-          "played": 13,
+          "position": 10,
+          "team": "Villarreal",
+          "played": 14,
           "won": 5,
-          "draw": 4,
-          "lost": 4,
-          "goalsFor": 18,
-          "goalsAgainst": 20,
-          "points": 19,
-          "goalDifference": -2,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "draw": 3,
+          "lost": 6,
+          "goalsFor": 21,
+          "goalsAgainst": 19,
+          "points": 18,
+          "goalDifference": 2,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "form": []
         },
         {
-          "position": 10,
+          "position": 11,
           "team": "Osasuna",
           "played": 14,
           "won": 4,
@@ -701,20 +715,6 @@
           "points": 16,
           "goalDifference": -10,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "form": []
-        },
-        {
-          "position": 11,
-          "team": "Villarreal",
-          "played": 13,
-          "won": 4,
-          "draw": 3,
-          "lost": 6,
-          "goalsFor": 19,
-          "goalsAgainst": 18,
-          "points": 15,
-          "goalDifference": 1,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "form": []
         },
         {
@@ -762,14 +762,14 @@
         {
           "position": 15,
           "team": "Celta Vigo",
-          "played": 13,
+          "played": 14,
           "won": 2,
           "draw": 7,
-          "lost": 4,
-          "goalsFor": 11,
-          "goalsAgainst": 12,
+          "lost": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 14,
           "points": 13,
-          "goalDifference": -1,
+          "goalDifference": -2,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "form": []
         },
@@ -851,20 +851,20 @@
     {
       "id": "bundesliga",
       "name": "Bundesliga",
-      "updatedAt": "2026-11-29T18:36:47.010Z",
+      "updatedAt": "2026-11-30T01:51:49.883Z",
       "source": "Bundesliga Resmi Veri",
       "table": [
         {
           "position": 1,
           "team": "Borussia Dortmund",
-          "played": 10,
+          "played": 11,
           "won": 7,
           "draw": 3,
-          "lost": 0,
-          "goalsFor": 17,
-          "goalsAgainst": 7,
+          "lost": 1,
+          "goalsFor": 18,
+          "goalsAgainst": 9,
           "points": 24,
-          "goalDifference": 10,
+          "goalDifference": 9,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "form": []
         },
@@ -913,14 +913,14 @@
         {
           "position": 5,
           "team": "Bayer Leverkusen",
-          "played": 10,
-          "won": 6,
+          "played": 11,
+          "won": 7,
           "draw": 1,
           "lost": 3,
-          "goalsFor": 24,
-          "goalsAgainst": 17,
-          "points": 19,
-          "goalDifference": 7,
+          "goalsFor": 26,
+          "goalsAgainst": 18,
+          "points": 22,
+          "goalDifference": 8,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "form": []
         },
@@ -1114,7 +1114,7 @@
     {
       "id": "serie-a",
       "name": "Serie A",
-      "updatedAt": "2026-11-29T18:36:47.010Z",
+      "updatedAt": "2026-11-30T01:51:49.883Z",
       "source": "Serie A Resmi Veri",
       "table": [
         {
@@ -1133,6 +1133,20 @@
         },
         {
           "position": 2,
+          "team": "AS Roma",
+          "played": 13,
+          "won": 10,
+          "draw": 3,
+          "lost": 0,
+          "goalsFor": 40,
+          "goalsAgainst": 11,
+          "points": 33,
+          "goalDifference": 29,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "form": []
+        },
+        {
+          "position": 3,
           "team": "Internazionale",
           "played": 13,
           "won": 10,
@@ -1146,21 +1160,21 @@
           "form": []
         },
         {
-          "position": 3,
-          "team": "AS Roma",
-          "played": 12,
+          "position": 4,
+          "team": "Como",
+          "played": 13,
           "won": 9,
-          "draw": 3,
-          "lost": 0,
-          "goalsFor": 36,
-          "goalsAgainst": 11,
-          "points": 30,
-          "goalDifference": 25,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "draw": 2,
+          "lost": 2,
+          "goalsFor": 23,
+          "goalsAgainst": 10,
+          "points": 29,
+          "goalDifference": 13,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "form": []
         },
         {
-          "position": 4,
+          "position": 5,
           "team": "AC Milan",
           "played": 12,
           "won": 8,
@@ -1171,20 +1185,6 @@
           "points": 27,
           "goalDifference": 14,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "form": []
-        },
-        {
-          "position": 5,
-          "team": "Como",
-          "played": 12,
-          "won": 8,
-          "draw": 2,
-          "lost": 2,
-          "goalsFor": 20,
-          "goalsAgainst": 10,
-          "points": 26,
-          "goalDifference": 10,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "form": []
         },
         {
@@ -1204,14 +1204,14 @@
         {
           "position": 7,
           "team": "Juventus",
-          "played": 12,
+          "played": 13,
           "won": 6,
           "draw": 3,
-          "lost": 3,
+          "lost": 4,
           "goalsFor": 19,
-          "goalsAgainst": 12,
+          "goalsAgainst": 15,
           "points": 21,
-          "goalDifference": 7,
+          "goalDifference": 4,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "form": []
         },
@@ -1301,20 +1301,6 @@
         },
         {
           "position": 14,
-          "team": "Monza",
-          "played": 12,
-          "won": 3,
-          "draw": 1,
-          "lost": 8,
-          "goalsFor": 20,
-          "goalsAgainst": 25,
-          "points": 10,
-          "goalDifference": -5,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "form": []
-        },
-        {
-          "position": 15,
           "team": "Lecce",
           "played": 12,
           "won": 3,
@@ -1325,6 +1311,20 @@
           "points": 10,
           "goalDifference": -13,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "form": []
+        },
+        {
+          "position": 15,
+          "team": "Monza",
+          "played": 13,
+          "won": 3,
+          "draw": 1,
+          "lost": 9,
+          "goalsFor": 20,
+          "goalsAgainst": 29,
+          "points": 10,
+          "goalDifference": -9,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "form": []
         },
         {
@@ -1405,7 +1405,7 @@
     {
       "id": "ligue-1",
       "name": "Ligue 1",
-      "updatedAt": "2026-11-29T18:36:47.010Z",
+      "updatedAt": "2026-11-30T01:51:49.883Z",
       "source": "Ligue 1 Resmi Veri",
       "table": [
         {
@@ -1480,20 +1480,6 @@
         },
         {
           "position": 6,
-          "team": "Lyon",
-          "played": 11,
-          "won": 6,
-          "draw": 2,
-          "lost": 3,
-          "goalsFor": 16,
-          "goalsAgainst": 9,
-          "points": 20,
-          "goalDifference": 7,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-          "form": []
-        },
-        {
-          "position": 7,
           "team": "Nice",
           "played": 12,
           "won": 6,
@@ -1507,7 +1493,35 @@
           "form": []
         },
         {
+          "position": 7,
+          "team": "Lyon",
+          "played": 12,
+          "won": 6,
+          "draw": 2,
+          "lost": 4,
+          "goalsFor": 17,
+          "goalsAgainst": 12,
+          "points": 20,
+          "goalDifference": 5,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+          "form": []
+        },
+        {
           "position": 8,
+          "team": "AS Monaco",
+          "played": 12,
+          "won": 5,
+          "draw": 5,
+          "lost": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 13,
+          "points": 20,
+          "goalDifference": 4,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+          "form": []
+        },
+        {
+          "position": 9,
           "team": "Lens",
           "played": 12,
           "won": 5,
@@ -1521,7 +1535,7 @@
           "form": []
         },
         {
-          "position": 9,
+          "position": 10,
           "team": "Toulouse",
           "played": 12,
           "won": 4,
@@ -1532,20 +1546,6 @@
           "points": 17,
           "goalDifference": 2,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-          "form": []
-        },
-        {
-          "position": 10,
-          "team": "AS Monaco",
-          "played": 11,
-          "won": 4,
-          "draw": 5,
-          "lost": 2,
-          "goalsFor": 14,
-          "goalsAgainst": 12,
-          "points": 17,
-          "goalDifference": 2,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
           "form": []
         },
         {
