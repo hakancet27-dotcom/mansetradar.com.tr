@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:anthropic-finds-theoretical-encryption-weaknesses_20261201",
+    "slug": "anthropic-finds-theoretical-encryption-weaknesses_20261201",
+    "title": "Anthropic Uncovers Theoretical Flaws in Advanced Encryption",
+    "summary": "AI developer Anthropic has announced that one of its latest unreleased models has identified theoretical weaknesses in sophisticated encryption technology, though experts confirm it poses no immediate threat to today's digital security systems.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "01.12.2026 14:10",
+    "date_iso": "2026-12-01",
+    "published_at": "2026-12-01T14:10:43+03:00",
+    "url": "/news/articles/2026/12/anthropic-finds-theoretical-encryption-weaknesses_20261201/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/anthropic-finds-theoretical-encryption-weaknesses_20261201/",
+    "detail_json_url": "/data/details/news/articles/2026/12/anthropic-finds-theoretical-encryption-weaknesses_20261201.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/anthropic-finds-theoretical-encryption-weaknesses_20261201.webp",
+    "image_alt": "Digital cybersecurity encryption code displayed on a technology screen.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/anthropic-finds-theoretical-encryption-weaknesses_20261201.webp",
+      "alt": "Digital cybersecurity encryption code displayed on a technology screen."
+    },
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "tags": [
+      "Anthropic",
+      "Encryption",
+      "Cybersecurity",
+      "Artificial Intelligence",
+      "Claude"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Claude Model Exposes Lattice Encryption Vulnerabilities</h2><p>Artificial intelligence firm Anthropic revealed on Monday that an unreleased version of its Claude chatbot has uncovered potential theoretical flaws in some of the world's most sophisticated encryption technology. The breakthrough focuses on structured lattices, the mathematical foundation underpinning modern encryption standards that secure everything from global bank transfers to sensitive diplomatic communications.</p><p>Despite the mathematical breakthrough, Anthropic emphasized that the findings pose zero practical threat to current security architectures. The algorithm developed by the AI solves specific mathematical problems at a rate that remains drastically slower than existing methods, rendering it ineffective for real-world cyberattacks today. However, the company noted that the results undermine its long-term confidence in structured lattice security frameworks.</p><h2>Technical Details of the Encryption Discovery</h2><ul><li>The targeted encryption systems, known as ML-KEM and ML-DSA, are promoted by the US government as the gold standard for security and were previously regarded as unbreakable even by quantum computers.</li><li>Anthropic undertook the research as part of its ongoing evaluation of AI models to understand how to make cryptographic security harder to attack.</li><li>The company has already shared its experimental results and findings directly with the US government for further analysis.</li></ul><h2>Future Implications for Global Online Security</h2><p>The discovery arrives during a broader debate regarding artificial intelligence capabilities, coinciding with UK Prime Minister Andy Burnham's recent warning that AI is approaching a tipping point where it could introduce significant harm. Cybersecurity experts agree that while immediate alarm is unnecessary, the breakthrough prompts critical discussions about the long-term resilience of global cryptographic standards.</p><p>University of Michigan professor Chris Peikert noted that while there is no near-term concern, the long-term trajectory requires careful monitoring. Confirming the need for continued vigilance, Anthropic has recommended that industries continue their ongoing transition to post-quantum cryptographic defenses while researchers study the newly exposed theoretical limitations.</p>",
+    "meta_title": "Anthropic AI Finds Theoretical Flaws in Advanced Encryption",
+    "meta_description": "AI firm Anthropic reveals an unreleased Claude model discovered theoretical weaknesses in top-tier encryption technology, raising long-term security questions.",
+    "spot": "AI developer Anthropic has announced that one of its latest unreleased models has identified theoretical weaknesses in sophisticated encryption technology, though experts confirm it poses no immediate threat to today's digital security systems.",
+    "word_count": 305,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "AI Model Finds Theoretical Flaws in Top Encryption",
+      "Anthropic Exposes Long-Term Risks in Lattice Encryption",
+      "Unreleased Claude Model Tests Limits of Modern Security"
+    ],
+    "visual_keywords": [
+      "cybersecurity digital encryption code",
+      "artificial intelligence technology concept",
+      "data security network servers"
+    ]
+  }
+}
