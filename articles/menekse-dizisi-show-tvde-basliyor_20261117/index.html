@@ -80,7 +80,8 @@
     header nav a.active { color: var(--brand); background: #fef2f2; }
     
     /* Layout */
-    .article-shell { margin: 40px auto 60px; display: grid; grid-template-columns: 1fr; gap: 40px; max-width: 800px; }
+    .article-shell { margin: 40px auto 60px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; max-width: 800px; }
+    .article-shell > article { min-width: 0; max-width: 100%; }
     .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 24px; transition: color 0.2s; }
     .back-link:hover { color: var(--brand); }
     
@@ -113,9 +114,9 @@
     .tool-btn svg { width: 16px; height: 16px; fill: currentColor; stroke: currentColor; stroke-width: 0.5; }
     
     /* Media */
-    .article-image { width: 100%; margin: 0 0 40px; background: #0f172a; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
-    .article-image img { width: 100%; height: auto; display: block; aspect-ratio: 16/9; object-fit: cover; }
-    .article-image figcaption { padding: 12px 16px; font-size: 0.85rem; color: #94a3b8; background: #0f172a; border-top: 1px solid #1e293b; text-align: right; font-family: var(--font-ui); }
+    .article-image { width: 100%; max-width: 100%; margin: 0 0 40px; background: #0f172a; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+    .article-image img { width: 100%; max-width: 100%; height: auto; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .article-image figcaption { box-sizing: border-box; width: 100%; max-width: 100%; padding: 12px 16px; font-size: 0.85rem; color: #94a3b8; background: #0f172a; border-top: 1px solid #1e293b; text-align: right; font-family: var(--font-ui); overflow-wrap: break-word; }
     
     /* Takeaways */
     .article-takeaways { margin: 0 0 40px; padding: 24px; background: #f8fafc; border: 1px solid var(--border); border-left: 4px solid var(--brand); border-radius: 8px; }
@@ -232,7 +233,7 @@
       <span>17.11.2026 12:05 &middot; mansetradar.com.tr</span>
       <div>
         <a href="/">Ana Sayfa</a>
-        <a href="/">Haberler</a>
+        <a href="/magazin/">Magazin</a>
       </div>
     </div>
   </div>
@@ -258,12 +259,13 @@
   <main class="article-shell">
     <article>
       <div class="article-header">
-        <a class="back-link" href="/">
+        <a class="back-link" href="/magazin/">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-          Tüm Haberler
+          Magazin
         </a>
         <div class="article-meta">
           <span class="meta-tag">TR Türkiye</span>
+          <a class="meta-tag" href="/magazin/" style="text-decoration:none;">Magazin</a>
           <span class="meta-trust">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
             Doğrulanmış
@@ -307,13 +309,16 @@
       
       <div class="article-district-banner" aria-label="Şile Yerel Masası">
         <div class="district-banner-text">
-          📍 Bu gelişme <strong>Şile</strong> ilçesini ilgilendirmektedir.
+          📍 Bu gelişme <strong>Şile</strong> (Ağva, Balibey, Çavuş) ilçesini ilgilendirmektedir.
         </div>
-        <a href="/istanbul/sile/" class="district-banner-btn">Şile Yerel Rehberi &amp; Nöbetçi Eczaneler →</a>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a href="/istanbul/sile/#eczane" class="district-banner-btn">💊 Şile Nöbetçi Eczaneleri →</a>
+          <a href="/istanbul/sile/" class="district-banner-btn" style="background:#0f172a;">📍 Şile İlçe Rehberi →</a>
+        </div>
       </div>
       
       <div class="article-body">
-        <h2>Önemli Gelişmeler</h2> <p>SHOW TV ekranlarında izleyiciyle buluşmaya hazırlanan, Limon Yapım imzalı <strong>Menekşe</strong> dizisi yalnızca etkileyici hikâyesiyle değil, titizlikle seçilen çekim mekânlarıyla da şimdiden büyük merak uyandırıyor. İstanbul’un tarihi ve coğrafi dokusunu yansıtan Şile, Nişantepe ve Reşadiye gibi farklı lokasyonlarda gerçekleştirilen çekimler, yapımın atmosferine ev sahipliği yapıyor. Şehrin farklı dokularını ekrana taşıyan projede her bir mekân, hikâyenin dünyasını tamamlayan tamamlayıcı bir unsur olarak öne çıkıyor.</p> <p>Çocukluk yıllarında başlayan büyük bir aşkın yıllar içindeki izlerini, ayrılıkları ve hesaplaşmaları ekrana taşıyan yapım, iki farklı hayatın kesiştiği noktada izleyicileri duygusal bir yolculuğa davet ediyor. Menekşe ve Murat’ın yıllara meydan okuyan aşkı; aile içi gerginlikler, sınıfsal farklılıklar ve geçmişten taşınan kırgınlıklarla sınanıyor. Genç oyuncuları deneyimli isimlerle buluşturan projenin başrollerini Güz Bozkurt ve Batuhan Demir paylaşıyor.</p> <p>Dizinin senaryosunu Merve Ateşoğlu Balıkçı, Baran Yıldırım Gündoğdu ve Vural Balıkçı kaleme alırken, yönetmen koltuğunda Fulya Yavuzoğlu ve Ece Tahtalıoğlu Pertez oturuyor. Projenin danışmanlığını Mehmet Uyar, genel koordinatörlüğünü ise Cafer Özgül üstleniyor. Kadroda ayrıca Çağrı Baylan, İlayda Sumak, Zeynep Serpil Bozkurt, Aysun Güven, Melike Baş, Ezgi Gezer, Çağatay Çabuk, Emel Kara, Merve Kurç, Rıza Sarıdoğan, Doğan Güneş ve Sibel Bay yer alıyor.</p> <h2>Öne Çıkan Noktalar</h2> <ul> <li><strong>Yayın Tarihi:</strong> Menekşe, 30 Kasım Pazartesi’den itibaren hafta içi her gün saat 16.30’da SHOW TV’de ekrana gelecek.</li> <li><strong>Güçlü Oyuncu Kadrosu:</strong> Başrollerini Güz Bozkurt ve Batuhan Demir'in paylaştığı dizide genç ve deneyimli isimler bir araya geliyor.</li> <li><strong>Özel Görsel Dünya:</strong> İstanbul'un Şile, Nişantepe ve Reşadiye gibi farklı lokasyonlarında çekilen dizi için özel kostüm ve styling çalışmaları yapıldı.</li> </ul> <h2>Neden Önemli?</h2> <p>Günlük dizi kuşağında iddialı bir konseptle yola çıkan Menekşe, sadece güçlü dramatik yapısıyla değil, aynı zamanda karakterlerin kişiliklerini ve yaşam tarzlarını yansıtan özel kostüm ve styling çalışmalarıyla da dikkat çekiyor. Kamera arkasında gösterilen bu titizlik, dizinin görsel dünyasını güçlendirirken İstanbul'un zengin mekân alternatiflerini ekranlara taşımasıyla da yapımın sektörel ve yapısal kalitesini artırıyor.</p> <div class="district-radar-box" style="margin:30px 0 20px; padding:20px; background:#f8fafc; border:1px solid #e2e8f0; border-left:5px solid #0284c7; border-radius:10px; font-size:0.92rem; line-height:1.6;"> <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px; border-bottom:1px solid #e2e8f0; padding-bottom:8px;"> <strong style="font-size:1.05rem; color:#0f172a;">📍 Şile Şehir Radarı &amp; Canlı Durum</strong> <span style="font-size:0.78rem; font-weight:700; color:#0284c7; background:#e0f2fe; padding:2px 8px; border-radius:999px;">Canlı Veri &middot; ManşetRadar</span> </div> <p style="margin:0 0 10px; color:#334155;">💧 <strong><a href="/hizmet/kamu/" class="article-context-link" title="İSKİ Su ve Baraj Durumu">İSKİ</a> Su Durumu:</strong> Şile genelinde ana şebeke suyu normal akmaktadır.</p> <p style="margin:0 0 14px; color:#334155;">🚇 <strong><a href="/hizmet/ulasim/" class="article-context-link" title="İETT Canlı Ulaşım">İETT</a> Ulaşım:</strong> Şile ana arterlerinde toplu taşıma hatları planlanan güzergahında çalışmaktadır.</p> <strong style="display:block; margin:0 0 6px; color:#0f172a;">💊 Şile Bu Gece Açık <a href="/hizmet/eczane/" class="article-context-link" title="İstanbul Nöbetçi Eczaneler">Nöbetçi Eczaneler</a>:</strong> <ul style="margin:0 0 14px 18px; padding:0; color:#475569;"> <li><strong>💊 BETÜL KETENCİ ECZANESİ:</strong> Hacıkasım Mahallesi Cumhuriyet Caddesi 42/B &middot; <a href="tel:2167042808" style="color:#16a34a; font-weight:700; text-decoration:none;">📞 2167042808 Hemen Ara</a></li><li><strong>💊 YEŞİLÇAY ECZANESİ:</strong> Ağva Merkez Mahallesi, Yakuplu Caddesi, 9/C &middot; <a href="tel:2167218900" style="color:#16a34a; font-weight:700; text-decoration:none;">📞 2167218900 Hemen Ara</a></li> </ul> <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;"> <a href="/istanbul/sile/#eczane" style="flex:1; min-width:160px; background:#16a34a; color:white; text-decoration:none; padding:7px 12px; border-radius:6px; font-weight:700; font-size:0.82rem; text-align:center;">💊 Tüm Şile Eczaneleri &amp; Yol Tarifi →</a> <a href="/hizmet/kamu/" style="flex:1; min-width:160px; background:#0284c7; color:white; text-decoration:none; padding:7px 12px; border-radius:6px; font-weight:700; font-size:0.82rem; text-align:center;">💧 Su &amp; Elektrik Kesinti Masası →</a> </div> </div>
+        <h2>Önemli Gelişmeler</h2> <p>SHOW TV ekranlarında izleyiciyle buluşmaya hazırlanan, Limon Yapım imzalı <strong>Menekşe</strong> dizisi yalnızca etkileyici hikâyesiyle değil, titizlikle seçilen çekim mekânlarıyla da şimdiden büyük merak uyandırıyor. İstanbul’un tarihi ve coğrafi dokusunu yansıtan <a href="/istanbul/sile/" class="article-context-link" title="Şile Nöbetçi Eczaneleri ve Yerel Haberleri">Şile</a>, Nişantepe ve Reşadiye gibi farklı lokasyonlarda gerçekleştirilen çekimler, yapımın atmosferine ev sahipliği yapıyor. Şehrin farklı dokularını ekrana taşıyan projede her bir mekân, hikâyenin dünyasını tamamlayan tamamlayıcı bir unsur olarak öne çıkıyor.</p> <p>Çocukluk yıllarında başlayan büyük bir aşkın yıllar içindeki izlerini, ayrılıkları ve hesaplaşmaları ekrana taşıyan yapım, iki farklı hayatın kesiştiği noktada izleyicileri duygusal bir yolculuğa davet ediyor. Menekşe ve Murat’ın yıllara meydan okuyan aşkı; aile içi gerginlikler, sınıfsal farklılıklar ve geçmişten taşınan kırgınlıklarla sınanıyor. Genç oyuncuları deneyimli isimlerle buluşturan projenin başrollerini Güz Bozkurt ve Batuhan Demir paylaşıyor.</p> <p>Dizinin senaryosunu Merve Ateşoğlu Balıkçı, Baran Yıldırım Gündoğdu ve Vural Balıkçı kaleme alırken, yönetmen koltuğunda Fulya Yavuzoğlu ve Ece Tahtalıoğlu Pertez oturuyor. Projenin danışmanlığını Mehmet Uyar, genel koordinatörlüğünü ise Cafer Özgül üstleniyor. Kadroda ayrıca Çağrı Baylan, İlayda Sumak, Zeynep Serpil Bozkurt, Aysun Güven, Melike Baş, Ezgi Gezer, Çağatay Çabuk, Emel Kara, Merve Kurç, Rıza Sarıdoğan, Doğan Güneş ve Sibel Bay yer alıyor.</p> <h2>Öne Çıkan Noktalar</h2> <ul> <li><strong>Yayın Tarihi:</strong> Menekşe, 30 Kasım Pazartesi’den itibaren hafta içi her gün saat 16.30’da SHOW TV’de ekrana gelecek.</li> <li><strong>Güçlü Oyuncu Kadrosu:</strong> Başrollerini Güz Bozkurt ve Batuhan Demir'in paylaştığı dizide genç ve deneyimli isimler bir araya geliyor.</li> <li><strong>Özel Görsel Dünya:</strong> İstanbul'un <a href="/istanbul/sile/" class="article-context-link" title="Şile Nöbetçi Eczaneleri ve Yerel Haberleri">Şile</a>, Nişantepe ve Reşadiye gibi farklı lokasyonlarında çekilen dizi için özel kostüm ve styling çalışmaları yapıldı.</li> </ul> <h2>Neden Önemli?</h2> <p>Günlük dizi kuşağında iddialı bir konseptle yola çıkan Menekşe, sadece güçlü dramatik yapısıyla değil, aynı zamanda karakterlerin kişiliklerini ve yaşam tarzlarını yansıtan özel kostüm ve styling çalışmalarıyla da dikkat çekiyor. Kamera arkasında gösterilen bu titizlik, dizinin görsel dünyasını güçlendirirken İstanbul'un zengin mekân alternatiflerini ekranlara taşımasıyla da yapımın sektörel ve yapısal kalitesini artırıyor.</p> <div class="district-radar-box" style="margin:30px 0 20px; padding:20px; background:#f8fafc; border:1px solid #e2e8f0; border-left:5px solid #0284c7; border-radius:10px; font-size:0.92rem; line-height:1.6;"> <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px; border-bottom:1px solid #e2e8f0; padding-bottom:8px;"> <strong style="font-size:1.05rem; color:#0f172a;">📍 Şile Şehir Radarı &amp; Canlı Durum</strong> <span style="font-size:0.78rem; font-weight:700; color:#0284c7; background:#e0f2fe; padding:2px 8px; border-radius:999px;">Canlı Veri &middot; ManşetRadar</span> </div> <p style="margin:0 0 10px; color:#334155;">💧 <strong><a href="/hizmet/kamu/" class="article-context-link" title="İSKİ Su ve Baraj Durumu">İSKİ</a> Su Durumu:</strong> Şile genelinde ana şebeke suyu normal akmaktadır.</p> <p style="margin:0 0 14px; color:#334155;">🚇 <strong><a href="/hizmet/ulasim/" class="article-context-link" title="İETT Canlı Ulaşım">İETT</a> Ulaşım:</strong> Şile ana arterlerinde toplu taşıma hatları planlanan güzergahında çalışmaktadır.</p> <strong style="display:block; margin:0 0 6px; color:#0f172a;">💊 Şile Bu Gece Açık <a href="/hizmet/eczane/" class="article-context-link" title="İstanbul Nöbetçi Eczaneler">Nöbetçi Eczaneler</a>:</strong> <ul style="margin:0 0 14px 18px; padding:0; color:#475569;"> <li><strong>💊 BETÜL KETENCİ ECZANESİ:</strong> Hacıkasım Mahallesi Cumhuriyet Caddesi 42/B &middot; <a href="tel:2167042808" style="color:#16a34a; font-weight:700; text-decoration:none;">📞 2167042808 Hemen Ara</a></li><li><strong>💊 YEŞİLÇAY ECZANESİ:</strong> Ağva Merkez Mahallesi, <a href="/istanbul/beylikduzu/" class="article-context-link" title="Yakuplu (Beylikdüzü) Nöbetçi Eczaneleri ve Rehberi">Yakuplu</a> Caddesi, 9/C &middot; <a href="tel:2167218900" style="color:#16a34a; font-weight:700; text-decoration:none;">📞 2167218900 Hemen Ara</a></li> </ul> <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;"> <a href="/istanbul/sile/#eczane" style="flex:1; min-width:160px; background:#16a34a; color:white; text-decoration:none; padding:7px 12px; border-radius:6px; font-weight:700; font-size:0.82rem; text-align:center;">💊 Tüm Şile Eczaneleri &amp; Yol Tarifi →</a> <a href="/hizmet/kamu/" style="flex:1; min-width:160px; background:#0284c7; color:white; text-decoration:none; padding:7px 12px; border-radius:6px; font-weight:700; font-size:0.82rem; text-align:center;">💧 Su &amp; Elektrik Kesinti Masası →</a> </div> </div>
       </div>
       
       <p class="article-source"><strong>Kaynak:</strong> haberturk.com</p>
@@ -337,9 +342,10 @@
         </div>
         <p style="font-size:0.88rem; color:#cbd5e1; margin-bottom:14px; line-height:1.45;">İstanbul'da bugün açık nöbetçi eczaneleri sorgulayabilir, canlı İETT hat değişikliklerini ve su/elektrik arıza bildirimlerini harita üzerinden anlık takip edebilirsiniz.</p>
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <a href="/hizmet/eczane/" style="flex:1; min-width:180px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); color:white; text-decoration:none; padding:8px 14px; border-radius:8px; font-weight:700; font-size:0.85rem; text-align:center;">💊 39 İlçe Nöbetçi Eczaneler →</a>
-          <a href="/hizmet/ulasim/" style="flex:1; min-width:180px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); color:white; text-decoration:none; padding:8px 14px; border-radius:8px; font-weight:700; font-size:0.85rem; text-align:center;">🚇 Canlı İETT Hat Bildirimleri →</a>
-          <a href="/hizmet/kamu/" style="flex:1; min-width:180px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); color:white; text-decoration:none; padding:8px 14px; border-radius:8px; font-weight:700; font-size:0.85rem; text-align:center;">💧 İSKİ &amp; BEDAŞ Kesintileri →</a>
+          <a href="/istanbul/" style="flex:1; min-width:160px; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.25); color:white; text-decoration:none; padding:8px 14px; border-radius:8px; font-weight:700; font-size:0.85rem; text-align:center;">📍 İstanbul 39 İlçe Rehberi →</a>
+          <a href="/hizmet/eczane/" style="flex:1; min-width:160px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); color:white; text-decoration:none; padding:8px 14px; border-radius:8px; font-weight:700; font-size:0.85rem; text-align:center;">💊 39 İlçe Nöbetçi Eczaneler →</a>
+          <a href="/hizmet/ulasim/" style="flex:1; min-width:160px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); color:white; text-decoration:none; padding:8px 14px; border-radius:8px; font-weight:700; font-size:0.85rem; text-align:center;">🚇 Canlı İETT Hat Bildirimleri →</a>
+          <a href="/hizmet/kamu/" style="flex:1; min-width:160px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); color:white; text-decoration:none; padding:8px 14px; border-radius:8px; font-weight:700; font-size:0.85rem; text-align:center;">💧 İSKİ &amp; BEDAŞ Kesintileri →</a>
         </div>
       </div>
       
@@ -351,8 +357,14 @@
   </main>
   
   <footer>
-    <div class="inner">
+    <div class="inner" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
       <p><a href="/">mansetradar.com.tr</a> &copy; 2026. Türkiye, Amerika ve Almanya&#x27;dan güncel haberler.</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-size:0.85rem;">
+        <a href="/kunye/">Künye</a>
+        <a href="/yayin-ilkeleri/">Yayın İlkeleri</a>
+        <a href="/iletisim/">İletişim</a>
+        <a href="/privacy/">Gizlilik</a>
+      </div>
     </div>
   </footer>
   

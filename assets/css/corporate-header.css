@@ -351,7 +351,7 @@ header .market-label, header .market-status { display: none !important; }
   background: var(--brand-red) !important;
   border: none !important;
   padding: 0 !important;
-  height: 40px !important;
+  height: 46px !important;
   position: relative !important;
   z-index: 25 !important;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1) !important;
@@ -381,12 +381,13 @@ header .market-label, header .market-status { display: none !important; }
 .topic-list::-webkit-scrollbar { display: none !important; }
 
 .topic-link {
-  color: rgba(255, 255, 255, 0.9) !important;
-  font-size: 0.84rem !important;
-  font-weight: 700 !important;
+  color: #ffffff !important;
+  font-size: 0.90rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.03em !important;
   text-decoration: none !important;
-  padding: 0 14px !important;
-  height: 40px !important;
+  padding: 0 13px !important;
+  height: 46px !important;
   display: inline-flex !important;
   align-items: center !important;
   border-radius: 0 !important;
@@ -616,12 +617,13 @@ header .market-label, header .market-status { display: none !important; }
   }
   
   .breaking {
-    height: 36px !important;
+    height: 42px !important;
   }
   .topic-link {
-    font-size: 0.78rem !important;
-    padding: 0 10px !important;
-    height: 36px !important;
+    font-size: 0.84rem !important;
+    padding: 0 11px !important;
+    height: 42px !important;
+    letter-spacing: 0.025em !important;
   }
   
   .corporate-city-bar {
@@ -1117,3 +1119,178 @@ header .market-label, header .market-status { display: none !important; }
     font-size: 0.72rem !important;
   }
 }
+
+/* MANSETRADAR_UI_POLISH_START */
+/* Option 2 red category nav (desktop >= 901px & mobile <= 900px), header flex, and dark-mode contrast */
+@media (min-width: 901px) {
+  header.site-header .inner,
+  header .inner {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 14px !important;
+  }
+  header .header-search {
+    flex: 1 1 220px !important;
+    min-width: 180px !important;
+    max-width: 420px !important;
+  }
+  header .market-strip {
+    flex: 0 0 auto !important;
+    max-width: none !important;
+    overflow: visible !important;
+  }
+  .breaking {
+    height: 46px !important;
+    min-height: 46px !important;
+  }
+  .breaking .topic-link,
+  .topic-link {
+    color: #ffffff !important;
+    font-size: 0.90rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.03em !important;
+    padding: 0 13px !important;
+    height: 46px !important;
+    line-height: 46px !important;
+    border-radius: 0 !important;
+    border-bottom: 3px solid transparent !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+  .breaking .topic-list .topic-link:hover,
+  .topic-link:hover {
+    color: #ffffff !important;
+    background: rgba(0, 0, 0, 0.14) !important;
+  }
+  .breaking .topic-list .topic-link.primary.is-active,
+  .breaking .topic-list .topic-link.active,
+  .breaking .topic-list .topic-link.is-active,
+  .topic-link.primary.is-active,
+  .topic-link.is-active {
+    color: #ffffff !important;
+    background: rgba(0, 0, 0, 0.18) !important;
+    border-bottom-color: #ffffff !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .breaking {
+    height: 42px !important;
+    min-height: 42px !important;
+  }
+  .breaking .topic-link,
+  .topic-link {
+    font-size: 0.84rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.025em !important;
+    padding: 0 11px !important;
+    height: 42px !important;
+    line-height: 42px !important;
+    color: #ffffff !important;
+  }
+}
+
+body.dark-mode header .market-strip .market-item,
+body.dark-mode header .market-strip .market-item.up,
+body.dark-mode header .market-strip .market-item.down,
+body.dark-mode header .market-strip .market-item.neutral {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+}
+body.dark-mode header .market-strip .market-name {
+  color: #94a3b8 !important;
+}
+body.dark-mode header .market-strip .market-value,
+body.dark-mode header .market-item.up .market-value,
+body.dark-mode header .market-item.down .market-value,
+body.dark-mode header .market-item.neutral .market-value {
+  color: #f8fafc !important;
+}
+body.dark-mode header .market-strip .market-change.up,
+body.dark-mode header .market-item.up .market-change {
+  color: #4ade80 !important;
+  background: rgba(34, 197, 94, 0.16) !important;
+}
+body.dark-mode header .market-strip .market-change.down,
+body.dark-mode header .market-item.down .market-change {
+  color: #f87171 !important;
+  background: rgba(239, 68, 68, 0.16) !important;
+}
+body.dark-mode header .market-strip .market-change.neutral,
+body.dark-mode header .market-item.neutral .market-change {
+  color: #cbd5e1 !important;
+  background: #334155 !important;
+}
+body.dark-mode .header-search .search-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Ccircle cx='10.8' cy='10.8' r='7.2' stroke='%23cbd5e1' stroke-width='2'/%3E%3Cpath d='M16.1 16.1L21 21' stroke='%23f87171' stroke-width='2.25' stroke-linecap='round'/%3E%3C/svg%3E") !important;
+}
+body.dark-mode .showcase-title,
+body.dark-mode #main-title,
+body.dark-mode #turkiye-title,
+body.dark-mode .country-name,
+body.dark-mode .country-title,
+body.dark-mode .page-heading {
+  color: #f8fafc !important;
+}
+body.dark-mode .showcase-note,
+body.dark-mode .country-subtitle {
+  color: #cbd5e1 !important;
+}
+body.dark-mode footer {
+  background: #0f172a !important;
+  color: #cbd5e1 !important;
+  border-top: 1px solid #1e293b !important;
+}
+body.dark-mode footer h4 {
+  color: #f8fafc !important;
+}
+body.dark-mode footer p,
+body.dark-mode footer a,
+body.dark-mode .footer-bottom {
+  color: #cbd5e1 !important;
+}
+body.dark-mode footer a:hover {
+  color: #ffffff !important;
+}
+body.dark-mode .weather-list li,
+body.dark-mode .footer-weather-list li {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+}
+body.dark-mode .weather-city {
+  color: #f8fafc !important;
+}
+body.dark-mode .weather-temp {
+  color: #38bdf8 !important;
+}
+body.dark-mode .weather-meta {
+  color: #94a3b8 !important;
+}
+
+@media (max-width: 640px) {
+  body.dark-mode .showcase-grid .mobile-market-strip,
+  body.dark-mode.mobile-home-ux-ready .market-strip {
+    background: #0f172a !important;
+    border-color: #334155 !important;
+  }
+  body.dark-mode .showcase-grid .mobile-market-strip .market-item,
+  body.dark-mode.mobile-home-ux-ready .market-strip .market-item,
+  body.dark-mode.mobile-home-ux-ready .market-strip .market-item.up,
+  body.dark-mode.mobile-home-ux-ready .market-strip .market-item.down,
+  body.dark-mode.mobile-home-ux-ready .market-strip .market-item.neutral {
+    background: #1e293b !important;
+    border-color: #334155 !important;
+  }
+  body.dark-mode .showcase-grid .mobile-market-strip .market-name,
+  body.dark-mode.mobile-home-ux-ready .market-name {
+    color: #94a3b8 !important;
+  }
+  body.dark-mode .showcase-grid .mobile-market-strip .market-value,
+  body.dark-mode.mobile-home-ux-ready .market-value,
+  body.dark-mode.mobile-home-ux-ready .market-item.up .market-value,
+  body.dark-mode.mobile-home-ux-ready .market-item.down .market-value {
+    color: #f8fafc !important;
+  }
+}
+/* MANSETRADAR_UI_POLISH_END */

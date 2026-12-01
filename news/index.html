@@ -88,6 +88,46 @@
     body.dark-mode .topic-link {
       color: #cbd5e1;
     }
+    body.dark-mode .showcase-title,
+    body.dark-mode #main-title,
+    body.dark-mode .country-name,
+    body.dark-mode .country-title,
+    body.dark-mode .page-heading {
+      color: #f8fafc !important;
+    }
+    body.dark-mode .showcase-note,
+    body.dark-mode .country-subtitle {
+      color: #cbd5e1 !important;
+    }
+    body.dark-mode .market-value {
+      color: #f8fafc !important;
+    }
+    body.dark-mode footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      border-top: 1px solid #1e293b;
+    }
+    body.dark-mode footer h4 {
+      color: #f8fafc;
+    }
+    body.dark-mode footer p,
+    body.dark-mode footer a,
+    body.dark-mode .footer-bottom {
+      color: #cbd5e1;
+    }
+    body.dark-mode .weather-list li {
+      background: #1e293b;
+      border-color: #334155;
+    }
+    body.dark-mode .weather-city {
+      color: #f8fafc;
+    }
+    body.dark-mode .weather-temp {
+      color: #38bdf8;
+    }
+    body.dark-mode .weather-meta {
+      color: #94a3b8;
+    }
     .theme-toggle-btn {
       background: #f1f5f9;
       border: 1px solid #cbd5e1;
@@ -2357,8 +2397,8 @@
       display: none !important;
     }
   </style>
-  <link rel="stylesheet" href="/assets/css/corporate-header.css?v=20261114_arrows">
-  <link rel="stylesheet" href="/assets/css/mobile-home-ux.css?v=20261114_mobonly">
+  <link rel="stylesheet" href="/assets/css/corporate-header.css?v=20261201_ui2">
+  <link rel="stylesheet" href="/assets/css/mobile-home-ux.css?v=20261201_ui2">
   <link rel="stylesheet" href="/assets/css/showcase-side-rotation.css?v=20260605e">
   <link rel="stylesheet" href="/assets/css/mobile-market-static.css?v=20260526a">
 </head>
@@ -2404,20 +2444,10 @@
           <strong class="market-value" id="market-sp500">5,762.48</strong>
           <span class="market-change up" id="market-sp500-change">+0.35%</span>
         </span>
-        <span class="market-item up" id="market-dow-item">
-          <span class="market-name">Dow Jones</span>
-          <strong class="market-value" id="market-dow">42,330.15</strong>
-          <span class="market-change up" id="market-dow-change">+0.22%</span>
-        </span>
         <span class="market-item up" id="market-nasdaq-item">
           <span class="market-name">Nasdaq</span>
           <strong class="market-value" id="market-nasdaq">18,189.17</strong>
           <span class="market-change up" id="market-nasdaq-change">+0.48%</span>
-        </span>
-        <span class="market-item down" id="market-eurusd-item">
-          <span class="market-name">EUR/USD</span>
-          <strong class="market-value" id="market-eurusd">1.0852</strong>
-          <span class="market-change down" id="market-eurusd-change">-0.14%</span>
         </span>
         <span class="market-item up" id="market-gold-item">
           <span class="market-name">Gold</span>
@@ -2432,15 +2462,15 @@
   <nav class="breaking" aria-label="News categories">
     <div class="inner">
       <div class="topic-list">
-        <a class="topic-link primary is-active" href="./" data-topic="son-dakika">Breaking</a>
-        <a class="topic-link" href="./?kategori=gundem" data-topic="gundem">Agenda</a>
-        <a class="topic-link" href="./?kategori=siyaset" data-topic="siyaset">Politics</a>
-        <a class="topic-link" href="./?kategori=ekonomi" data-topic="ekonomi">Economy</a>
-        <a class="topic-link" href="./?kategori=dunya" data-topic="dunya">World</a>
-        <a class="topic-link" href="./?kategori=spor" data-topic="spor">Sports</a>
-        <a class="topic-link" href="./?kategori=magazin" data-topic="magazin">Culture</a>
-        <a class="topic-link" href="./?kategori=teknoloji" data-topic="teknoloji">Technology</a>
-        <a class="topic-link" href="./?kategori=saglik" data-topic="saglik">Health</a>
+        <a class="topic-link primary is-active" href="./" data-topic="son-dakika">BREAKING</a>
+        <a class="topic-link" href="./?kategori=gundem" data-topic="gundem">AGENDA</a>
+        <a class="topic-link" href="./?kategori=siyaset" data-topic="siyaset">POLITICS</a>
+        <a class="topic-link" href="./?kategori=ekonomi" data-topic="ekonomi">ECONOMY</a>
+        <a class="topic-link" href="./?kategori=dunya" data-topic="dunya">WORLD</a>
+        <a class="topic-link" href="./?kategori=spor" data-topic="spor">SPORTS</a>
+        <a class="topic-link" href="./?kategori=magazin" data-topic="magazin">CULTURE</a>
+        <a class="topic-link" href="./?kategori=teknoloji" data-topic="teknoloji">TECHNOLOGY</a>
+        <a class="topic-link" href="./?kategori=saglik" data-topic="saglik">HEALTH</a>
       </div>
     </div>
   </nav>

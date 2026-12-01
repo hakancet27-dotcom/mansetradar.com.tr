@@ -45,7 +45,7 @@
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Hande Küden'den Fazıl Say'a 'Aşağılayıcı Tavır' Suçlaması", "description": "Özyeğin Filarmoni Orkestrası başkemancısı Hande Küden, Fazıl Say'ın provalardaki aşağılayıcı tavırları nedeniyle projeden ayrıldı. Say iddiaları yalanladı.", "datePublished": "2026-11-13T11:46:13+03:00", "dateModified": "2026-11-13T11:46:13+03:00", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mansetradar.com.tr/articles/2026/11/hande-kuden-fazil-say-suclama-asagilayici-tavirlar_20261113/"}, "author": {"@type": "Organization", "name": "ManşetRadar Haber Masası", "url": "https://mansetradar.com.tr/kunye.html"}, "publisher": {"@type": "Organization", "name": "Manşet Radar", "url": "https://mansetradar.com.tr", "logo": {"@type": "ImageObject", "url": "https://mansetradar.com.tr/assets/icons/icon-512x512.png", "width": 512, "height": 512}}, "keywords": ["Hande Küden", "Fazıl Say", "Özyeğin Filarmoni Orkestrası", "Klasik Müzik", "Magazin"], "inLanguage": "tr", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".spot", ".article-takeaways"]}, "image": {"@type": "ImageObject", "url": "https://mansetradar.com.tr/articles/2026/11/images/hande-kuden-fazil-say-suclama-asagilayici-tavirlar_20261113.webp", "width": 1280, "height": 720}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "mansetradar.com.tr", "item": "https://mansetradar.com.tr"}, {"@type": "ListItem", "position": 2, "name": "Magazin", "item": "https://mansetradar.com.tr/magazin/"}, {"@type": "ListItem", "position": 3, "name": "Hande Küden'den Fazıl Say'a 'Aşağılayıcı Tavır' Suçlaması", "item": "https://mansetradar.com.tr/articles/2026/11/hande-kuden-fazil-say-suclama-asagilayici-tavirlar_20261113/"}]}</script>
-  <title>Hande Küden&#x27;den Fazıl Say&#x27;a &#x27;Aşağılayıcı Tavır&#x27; Suçlaması | mansetradar.com.tr</title>
+  <title>Hande Küden&#x27;den Fazıl Say&#x27;a &#x27;Aşağılayıcı Tavır&#x27; Suçlaması</title>
   <style>
     :root {
       --brand: #b91c1c;
@@ -80,7 +80,8 @@
     header nav a.active { color: var(--brand); background: #fef2f2; }
     
     /* Layout */
-    .article-shell { margin: 40px auto 60px; display: grid; grid-template-columns: 1fr; gap: 40px; max-width: 800px; }
+    .article-shell { margin: 40px auto 60px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; max-width: 800px; }
+    .article-shell > article { min-width: 0; max-width: 100%; }
     .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 24px; transition: color 0.2s; }
     .back-link:hover { color: var(--brand); }
     
@@ -113,9 +114,9 @@
     .tool-btn svg { width: 16px; height: 16px; fill: currentColor; stroke: currentColor; stroke-width: 0.5; }
     
     /* Media */
-    .article-image { width: 100%; margin: 0 0 40px; background: #0f172a; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
-    .article-image img { width: 100%; height: auto; display: block; aspect-ratio: 16/9; object-fit: cover; }
-    .article-image figcaption { padding: 12px 16px; font-size: 0.85rem; color: #94a3b8; background: #0f172a; border-top: 1px solid #1e293b; text-align: right; font-family: var(--font-ui); }
+    .article-image { width: 100%; max-width: 100%; margin: 0 0 40px; background: #0f172a; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+    .article-image img { width: 100%; max-width: 100%; height: auto; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .article-image figcaption { box-sizing: border-box; width: 100%; max-width: 100%; padding: 12px 16px; font-size: 0.85rem; color: #94a3b8; background: #0f172a; border-top: 1px solid #1e293b; text-align: right; font-family: var(--font-ui); overflow-wrap: break-word; }
     
     /* Takeaways */
     .article-takeaways { margin: 0 0 40px; padding: 24px; background: #f8fafc; border: 1px solid var(--border); border-left: 4px solid var(--brand); border-radius: 8px; }
@@ -230,7 +231,7 @@
       <span>13.11.2026 11:46 &middot; mansetradar.com.tr</span>
       <div>
         <a href="/">Ana Sayfa</a>
-        <a href="/">Haberler</a>
+        <a href="/magazin/">Magazin</a>
       </div>
     </div>
   </div>
@@ -256,12 +257,13 @@
   <main class="article-shell">
     <article>
       <div class="article-header">
-        <a class="back-link" href="/">
+        <a class="back-link" href="/magazin/">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-          Tüm Haberler
+          Magazin
         </a>
         <div class="article-meta">
           <span class="meta-tag">TR Türkiye</span>
+          <a class="meta-tag" href="/magazin/" style="text-decoration:none;">Magazin</a>
           <span class="meta-trust">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
             Doğrulanmış
@@ -321,15 +323,21 @@
       
       
       <div class="article-footer-sections">
-        <section class="related-news" aria-label="related-news"><h2>İlgili Haberler</h2><div class="related-grid"><article class="related-card"><a href="/articles/2026/10/somer-sivrioglu-didem-belen-ihanet-suclamasi-ayrilik_20261021/">Didem Belen&#x27;den Somer Sivrioğlu&#x27;na İhanet Suçlaması: İlişki Bitti!</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">21.10.2026 12:51</time></div></article><article class="related-card"><a href="/articles/2026/11/zuhal-olcaydan-haluk-bilginere-turk-sinemasi-gondermesi_20261113/">Zuhal Olcay&#x27;dan Eski Eşi Haluk Bilginer&#x27;e &#x27;Türk Sineması&#x27; Göndermesi</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">13.11.2026 11:46</time></div></article><article class="related-card"><a href="/articles/2026/11/cemre-bayselin-pozlarina-begeni-yagmuru_20261111/">Cemre Baysel&#x27;in yeni sosyal medya paylaşımları büyük beğeni topladı</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">11.11.2026 03:55</time></div></article><article class="related-card"><a href="/articles/2026/11/coskun-sabahtan-vasiyet-aciklamasi-kadir-inanir_20261111/">Coşkun Sabah&#x27;tan Vasiyet Açıklaması: Daha 20-30 Sene Yaşayacağız</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">11.11.2026 03:55</time></div></article><article class="related-card"><a href="/articles/2026/11/bruce-willisin-saglik-durumu-hakkinda-uzucu-haber-hastaligi-ilerliyor_20261109/">Bruce Willis&#x27;in Sağlık Durumu Hakkında Üzücü Haber: Hastalığı İlerliyor</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">09.11.2026 18:15</time></div></article><article class="related-card"><a href="/articles/2026/11/uzay-hepari-hayati-ve-kariyeri-detaylari_20261107/">90&#x27;ların Müzik Dehası Uzay Heparı&#x27;nın Hayatı ve Kariyeri</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">07.11.2026 19:59</time></div></article><article class="related-card"><a href="/articles/2026/11/jodie-sweetin-zor-gunler-borc-para-itirafi_20261107/">Ünlü çocuk yıldız Jodie Sweetin&#x27;in acı itirafı: İşe gitmek için bile borç aldım</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">07.11.2026 19:59</time></div></article><article class="related-card"><a href="/articles/2026/11/oyuncu-yesim-gulun-aci-gunu-hayat-arkadasi-gokhan-suar-hayatini-kaybetti_20261107/">Oyuncu Yeşim Gül&#x27;ün acı günü: Hayat arkadaşı Gökhan Suar hayatını kaybetti</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">07.11.2026 03:19</time></div></article></div></section>
+        <section class="related-news" aria-label="related-news"><h2>İlgili Haberler</h2><div class="related-grid"><article class="related-card"><a href="/articles/2026/10/somer-sivrioglu-didem-belen-ihanet-suclamasi-ayrilik_20261021/">Didem Belen&#x27;den Somer Sivrioğlu&#x27;na İhanet Suçlaması: İlişki Bitti!</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">21.10.2026 12:51</time></div></article><article class="related-card"><a href="/articles/2026/12/jurassic-parkin-yapimcisi-gerald-r-molen-vefat-etti_20261201/">Jurassic Park ve Schindler&#x27;in Listesi&#x27;nin Yapımcısı Gerald R. Molen Hayatını Kaybetti</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">01.12.2026 14:54</time></div></article><article class="related-card"><a href="/articles/2026/12/mila-kunis-ve-ashton-kutcherin-ev-duzeni-degisti_20261201/">Mila Kunis&#x27;in setlere dönüşü evdeki tüm dengeleri sarstı</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">01.12.2026 13:26</time></div></article><article class="related-card"><a href="/articles/2026/12/poppy-delevingne-40-yasinda-ikinci-kez-hamile_20261201/">Poppy Delevingne 40 yaşında ikinci kez hamile</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">01.12.2026 13:26</time></div></article><article class="related-card"><a href="/articles/2026/11/russell-brand-taciz-davasi-evlilik-tarihini-hatirlayamadi_20261121/">Russell Brand taciz davası ifadesinde Katy Perry ile evliliğini hatırlayamadı</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">21.11.2026 15:44</time></div></article><article class="related-card"><a href="/articles/2026/11/larry-poindexter-araba-carpmasi-sonucu-hayatini-kaybetti_20261119/">Ünlü oyuncu Larry Poindexter araba çarpması sonucu hayatını kaybetti</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">19.11.2026 15:51</time></div></article><article class="related-card"><a href="/articles/2026/11/sahil-guvenlik-yildizi-erika-eleniak-ozel-abone-sayfasi-acit_20261119/">Sahil Güvenlik Yıldızı Erika Eleniak: Kiramı Ödeyemediğim İçin Özel Abone Sayfası Açtım</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">19.11.2026 13:40</time></div></article><article class="related-card"><a href="/articles/2026/11/amanda-seyfried-ayrildigi-kocasinin-oyununa-ciceklerle-gitti_20261119/">Boşandığı eşinin oyununa çiçeklerle gitti</a><div class="related-meta"><span class="related-topic">Magazin</span><time class="related-date">19.11.2026 07:48</time></div></article></div></section>
         <section class="article-comments" aria-label="article-comments"><h2>Yorumlar</h2><form id="comment-form" class="comment-form"><input id="comment-name" type="text" maxlength="40" placeholder="Ad Soyad"><textarea id="comment-text" rows="4" maxlength="700" placeholder="Yorumunuzu yazın"></textarea><button type="submit">Yorum Gönder</button></form><div id="comment-list" class="comment-list"></div></section>
       </div>
     </article>
   </main>
   
   <footer>
-    <div class="inner">
+    <div class="inner" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
       <p><a href="/">mansetradar.com.tr</a> &copy; 2026. Türkiye, Amerika ve Almanya&#x27;dan güncel haberler.</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-size:0.85rem;">
+        <a href="/kunye/">Künye</a>
+        <a href="/yayin-ilkeleri/">Yayın İlkeleri</a>
+        <a href="/iletisim/">İletişim</a>
+        <a href="/privacy/">Gizlilik</a>
+      </div>
     </div>
   </footer>
   
