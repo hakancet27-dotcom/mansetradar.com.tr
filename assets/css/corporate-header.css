@@ -1222,6 +1222,28 @@ body.dark-mode header .market-item.neutral .market-change {
   color: #cbd5e1 !important;
   background: #334155 !important;
 }
+.header-search .search-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  width: 20px !important;
+  height: 20px !important;
+  margin-right: 8px !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  color: transparent !important;
+  background-color: transparent !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Ccircle cx='10.8' cy='10.8' r='7.2' stroke='%23171727' stroke-width='2'/%3E%3Cpath d='M16.1 16.1L21 21' stroke='%23E10600' stroke-width='2.25' stroke-linecap='round'/%3E%3C/svg%3E") !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-size: 20px 20px !important;
+}
+.header-search .search-icon::before,
+.header-search .search-icon::after {
+  display: none !important;
+  content: none !important;
+}
 body.dark-mode .header-search .search-icon {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Ccircle cx='10.8' cy='10.8' r='7.2' stroke='%23cbd5e1' stroke-width='2'/%3E%3Cpath d='M16.1 16.1L21 21' stroke='%23f87171' stroke-width='2.25' stroke-linecap='round'/%3E%3C/svg%3E") !important;
 }
