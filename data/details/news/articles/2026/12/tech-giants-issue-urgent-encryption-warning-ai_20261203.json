@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:tech-giants-issue-urgent-encryption-warning-ai_20261203",
+    "slug": "tech-giants-issue-urgent-encryption-warning-ai_20261203",
+    "title": "Tech Giants Issue Urgent Encryption Warning Over AI Threats",
+    "summary": "Major technology companies have issued an urgent joint call for organizations to upgrade their security systems as soon as possible following a warning from the US National Security Agency (NSA) regarding undisclosed AI threats to global encryption standards.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "03.12.2026 19:34",
+    "date_iso": "2026-12-03",
+    "published_at": "2026-12-03T19:34:03+03:00",
+    "url": "/news/articles/2026/12/tech-giants-issue-urgent-encryption-warning-ai_20261203/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/tech-giants-issue-urgent-encryption-warning-ai_20261203/",
+    "detail_json_url": "/data/details/news/articles/2026/12/tech-giants-issue-urgent-encryption-warning-ai_20261203.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/tech-giants-issue-urgent-encryption-warning-ai_20261203.webp",
+    "image_alt": "Abstract digital cybersecurity and encryption concept showing data protection.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/tech-giants-issue-urgent-encryption-warning-ai_20261203.webp",
+      "alt": "Abstract digital cybersecurity and encryption concept showing data protection."
+    },
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "tags": [
+      "Artificial Intelligence",
+      "Cybersecurity",
+      "Encryption",
+      "Tech News",
+      "NSA"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Tech Leaders Urge Rapid Security Upgrades</h2><p>Some of the world's largest technology companies have united to urge organizations globally to update their security systems immediately. Signatories to the joint statement include OpenAI, Anthropic, Microsoft, Google, Cloudflare, Amazon, Oracle, and Apple. The urgent recommendation follows a security warning issued by the US National Security Agency (NSA) regarding recent, undisclosed discoveries by leading artificial intelligence companies that could pose a significant threat to encryption frameworks protecting sensitive digital information.</p><p>While the NSA stressed that these findings do not currently represent an immediate and widespread threat, the technology sector is taking preemptive action. Governments have also responded, with UK Prime Minister Andy Burnham emphasizing the need for robust guardrails and digital defenses while noting that the UK maintains strong national cybersecurity measures.</p><h2>Key Findings and Industry Response</h2><ul><li>Major tech firms including Google, Microsoft, OpenAI, and Apple signed the joint security call.</li><li>The NSA warned that recent AI discoveries could threaten encryption systems protecting sensitive data.</li><li>Signatories have not yet revealed specific details regarding how AI could undermine current encryption standards.</li></ul><h2>Accelerated AI Risks and Future Security</h2><p>Encryption technology is fundamental to modern digital infrastructure, securing everything from everyday WhatsApp conversations to high-value bank transfers. While experts have long understood that future quantum computers could eventually break existing cryptographic systems, new concerns focus on how rapid advancements in artificial intelligence might accelerate the discovery of vulnerabilities. Industry leaders warn that delaying modernization exposes sensitive information, increases operational costs, and disrupts critical mission systems as cyber attack frequencies continue to rise.</p>",
+    "meta_title": "Tech Giants Issue Urgent Encryption Warning Over AI Threats",
+    "meta_description": "Major tech firms including OpenAI and Google urge immediate security upgrades following an NSA warning about AI-driven threats to encryption systems.",
+    "spot": "Major technology companies have issued an urgent joint call for organizations to upgrade their security systems as soon as possible following a warning from the US National Security Agency (NSA) regarding undisclosed AI threats to global encryption standards.",
+    "word_count": 256,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "Major tech firms issue urgent encryption warning",
+      "NSA and AI tech giants sound security alarm",
+      "Why tech leaders demand rapid encryption updates"
+    ],
+    "visual_keywords": [
+      "cybersecurity server room",
+      "digital data encryption lock",
+      "artificial intelligence technology concept",
+      "tech corporation headquarters"
+    ]
+  }
+}
