@@ -43,7 +43,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
 
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Japon Ustalardan Kastamonu Cide'de Köy Okuluna Destek", "description": "Japonya'dan gelen belgesel ekibi, Kastamonu Cide'deki köy okulunun tadilatını üstlendi. Isıtma ve donanım çalışmalarının yüzde 80'i tamamlandı.", "datePublished": "2026-11-19T12:35:08+03:00", "dateModified": "2026-11-19T12:35:08+03:00", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mansetradar.com.tr/articles/2026/11/japon-ustalardan-cide-de-koy-okuluna-destek_20261119/"}, "author": {"@type": "Organization", "name": "ManşetRadar Haber Masası", "url": "https://mansetradar.com.tr/kunye.html"}, "publisher": {"@type": "Organization", "name": "Manşet Radar", "url": "https://mansetradar.com.tr", "logo": {"@type": "ImageObject", "url": "https://mansetradar.com.tr/assets/icons/icon-512x512.png", "width": 512, "height": 512}}, "keywords": ["Cide", "Kastamonu", "Japonya", "Köy Okulu", "Eğitim"], "inLanguage": "tr", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".spot", ".article-takeaways"]}, "image": {"@type": "ImageObject", "url": "https://mansetradar.com.tr/articles/2026/11/images/japon-ustalardan-cide-de-koy-okuluna-destek_20261119.webp", "width": 1280, "height": 720}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Japon Ustalardan Kastamonu Cide'de Köy Okuluna Destek", "description": "Japonya'dan gelen belgesel ekibi, Kastamonu Cide'deki köy okulunun tadilatını üstlendi. Isıtma ve donanım çalışmalarının yüzde 80'i tamamlandı.", "datePublished": "2026-11-19T12:35:08+03:00", "dateModified": "2026-11-19T12:35:08+03:00", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mansetradar.com.tr/articles/2026/11/japon-ustalardan-cide-de-koy-okuluna-destek_20261119/"}, "author": {"@type": "Organization", "name": "ManşetRadar Haber Masası", "url": "https://mansetradar.com.tr/kunye/"}, "publisher": {"@type": "Organization", "name": "Manşet Radar", "url": "https://mansetradar.com.tr", "logo": {"@type": "ImageObject", "url": "https://mansetradar.com.tr/assets/icons/icon-512x512.png", "width": 512, "height": 512}}, "keywords": ["Cide", "Kastamonu", "Japonya", "Köy Okulu", "Eğitim"], "inLanguage": "tr", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".spot", ".article-takeaways"]}, "image": {"@type": "ImageObject", "url": "https://mansetradar.com.tr/articles/2026/11/images/japon-ustalardan-cide-de-koy-okuluna-destek_20261119.webp", "width": 1280, "height": 720}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "mansetradar.com.tr", "item": "https://mansetradar.com.tr"}, {"@type": "ListItem", "position": 2, "name": "Gündem", "item": "https://mansetradar.com.tr/gundem/"}, {"@type": "ListItem", "position": 3, "name": "Japon Ustalardan Kastamonu Cide'de Köy Okuluna Destek", "item": "https://mansetradar.com.tr/articles/2026/11/japon-ustalardan-cide-de-koy-okuluna-destek_20261119/"}]}</script>
   <title>Japon Ustalardan Cide&#x27;de Köy Okuluna Destek: Türkiye&#x27;yi Seviyoruz</title>
   <style>
@@ -80,7 +80,8 @@
     header nav a.active { color: var(--brand); background: #fef2f2; }
     
     /* Layout */
-    .article-shell { margin: 40px auto 60px; display: grid; grid-template-columns: 1fr; gap: 40px; max-width: 800px; }
+    .article-shell { margin: 40px auto 60px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; max-width: 800px; }
+    .article-shell > article { min-width: 0; max-width: 100%; }
     .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 24px; transition: color 0.2s; }
     .back-link:hover { color: var(--brand); }
     
@@ -113,9 +114,9 @@
     .tool-btn svg { width: 16px; height: 16px; fill: currentColor; stroke: currentColor; stroke-width: 0.5; }
     
     /* Media */
-    .article-image { width: 100%; margin: 0 0 40px; background: #0f172a; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
-    .article-image img { width: 100%; height: auto; display: block; aspect-ratio: 16/9; object-fit: cover; }
-    .article-image figcaption { padding: 12px 16px; font-size: 0.85rem; color: #94a3b8; background: #0f172a; border-top: 1px solid #1e293b; text-align: right; font-family: var(--font-ui); }
+    .article-image { width: 100%; max-width: 100%; margin: 0 0 40px; background: #0f172a; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+    .article-image img { width: 100%; max-width: 100%; height: auto; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .article-image figcaption { box-sizing: border-box; width: 100%; max-width: 100%; padding: 12px 16px; font-size: 0.85rem; color: #94a3b8; background: #0f172a; border-top: 1px solid #1e293b; text-align: right; font-family: var(--font-ui); overflow-wrap: break-word; }
     
     /* Takeaways */
     .article-takeaways { margin: 0 0 40px; padding: 24px; background: #f8fafc; border: 1px solid var(--border); border-left: 4px solid var(--brand); border-radius: 8px; }
@@ -230,7 +231,7 @@
       <span>19.11.2026 12:35 &middot; mansetradar.com.tr</span>
       <div>
         <a href="/">Ana Sayfa</a>
-        <a href="/">Haberler</a>
+        <a href="/gundem/">Gündem</a>
       </div>
     </div>
   </div>
@@ -256,12 +257,13 @@
   <main class="article-shell">
     <article>
       <div class="article-header">
-        <a class="back-link" href="/">
+        <a class="back-link" href="/gundem/">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-          Tüm Haberler
+          Gündem
         </a>
         <div class="article-meta">
           <span class="meta-tag">TR Türkiye</span>
+          <a class="meta-tag" href="/gundem/" style="text-decoration:none;">Gündem</a>
           <span class="meta-trust">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
             Doğrulanmış
@@ -328,8 +330,14 @@
   </main>
   
   <footer>
-    <div class="inner">
+    <div class="inner" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
       <p><a href="/">mansetradar.com.tr</a> &copy; 2026. Türkiye, Amerika ve Almanya&#x27;dan güncel haberler.</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-size:0.85rem;">
+        <a href="/kunye/">Künye</a>
+        <a href="/yayin-ilkeleri/">Yayın İlkeleri</a>
+        <a href="/iletisim/">İletişim</a>
+        <a href="/privacy/">Gizlilik</a>
+      </div>
     </div>
   </footer>
   
