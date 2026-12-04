@@ -3,11 +3,50 @@
     "site": "mansetradar.com.tr",
     "site_url": "https://mansetradar.com.tr",
     "generated_at": "2026-12-04T00:00:00+00:00",
-    "article_count": 4351,
+    "article_count": 4352,
     "schema_version": 2,
     "section": "news-articles"
   },
   "articles": [
+    {
+      "id": "news/articles/2026/12:us-opposes-uk-bbc-licence-fee-streaming-proposal_20261204",
+      "slug": "us-opposes-uk-bbc-licence-fee-streaming-proposal_20261204",
+      "title": "US Expresses Concern Over UK Streaming Licence Fee Proposal",
+      "summary": "The Trump administration has raised strong objections to reported UK government proposals that could force streaming subscribers using platforms like Netflix and Amazon Prime to pay a levy to help fund the BBC, warning the measure discriminates against US t...",
+      "category": "Siyaset",
+      "category_slug": "siyaset",
+      "topic_slug": "siyaset",
+      "topic_label": "Siyaset",
+      "country": "USA",
+      "language": "en",
+      "language_label": "English",
+      "section": "news/articles",
+      "section_name": "US News",
+      "url_prefix": "news/articles/2026/12",
+      "date": "04.12.2026 14:06",
+      "date_iso": "2026-12-04",
+      "published_at": "2026-12-04T14:06:03+03:00",
+      "url": "/news/articles/2026/12/us-opposes-uk-bbc-licence-fee-streaming-proposal_20261204/",
+      "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/us-opposes-uk-bbc-licence-fee-streaming-proposal_20261204/",
+      "detail_json_url": "/data/details/news/articles/2026/12/us-opposes-uk-bbc-licence-fee-streaming-proposal_20261204.json",
+      "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/us-opposes-uk-bbc-licence-fee-streaming-proposal_20261204.webp",
+      "image_alt": "Illustration showing streaming services and BBC symbols representing licence fee debate",
+      "image": {
+        "url": "https://mansetradar.com.tr/news/articles/2026/12/images/us-opposes-uk-bbc-licence-fee-streaming-proposal_20261204.webp",
+        "alt": "Illustration showing streaming services and BBC symbols representing licence fee debate"
+      },
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "tags": [
+        "BBC",
+        "TV Licence Fee",
+        "US State Department",
+        "Streaming Services",
+        "UK Politics"
+      ],
+      "quality_score": 100,
+      "review_status": "published"
+    },
     {
       "id": "news/articles/2026/12:tech-giants-issue-urgent-encryption-warning-ai_20261203",
       "slug": "tech-giants-issue-urgent-encryption-warning-ai_20261203",
