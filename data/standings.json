@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-04T10:28:43.266Z",
+  "updatedAt": "2026-12-04T22:46:58.953Z",
   "source": "Maçkolik arşiv/HTML scrape/football-data.org/Wikipedia/API-FOOTBALL/TheSportsDB",
   "defaultLeagueId": "super-lig",
   "leagues": [
     {
       "id": "super-lig",
       "name": "Süper Lig",
-      "updatedAt": "2026-12-04T10:28:43.266Z",
+      "updatedAt": "2026-12-04T22:46:58.953Z",
       "source": "TFF / Resmi Canlı Veri",
       "table": [
         {
           "position": 1,
           "team": "Galatasaray",
-          "played": 13,
-          "won": 10,
+          "played": 14,
+          "won": 11,
           "draw": 2,
           "lost": 1,
-          "goalsFor": 30,
-          "goalsAgainst": 17,
-          "points": 32,
-          "goalDifference": 13,
+          "goalsFor": 33,
+          "goalsAgainst": 19,
+          "points": 35,
+          "goalDifference": 14,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "form": []
         },
@@ -124,14 +124,14 @@
         {
           "position": 9,
           "team": "Çaykur Rizespor",
-          "played": 13,
+          "played": 14,
           "won": 6,
           "draw": 2,
-          "lost": 5,
-          "goalsFor": 18,
-          "goalsAgainst": 18,
+          "lost": 6,
+          "goalsFor": 20,
+          "goalsAgainst": 21,
           "points": 20,
-          "goalDifference": 0,
+          "goalDifference": -1,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "form": []
         },
@@ -269,7 +269,7 @@
     {
       "id": "premier-league",
       "name": "Premier League",
-      "updatedAt": "2026-12-04T10:28:43.266Z",
+      "updatedAt": "2026-12-04T22:46:58.953Z",
       "source": "Premier League Resmi Veri",
       "table": [
         {
@@ -560,7 +560,7 @@
     {
       "id": "la-liga",
       "name": "La Liga",
-      "updatedAt": "2026-12-04T10:28:43.266Z",
+      "updatedAt": "2026-12-04T22:46:58.953Z",
       "source": "La Liga Resmi Veri",
       "table": [
         {
@@ -649,6 +649,20 @@
         },
         {
           "position": 7,
+          "team": "Alavés",
+          "played": 15,
+          "won": 5,
+          "draw": 5,
+          "lost": 5,
+          "goalsFor": 22,
+          "goalsAgainst": 21,
+          "points": 20,
+          "goalDifference": 1,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "form": []
+        },
+        {
+          "position": 8,
           "team": "Racing Santander",
           "played": 14,
           "won": 6,
@@ -662,7 +676,7 @@
           "form": []
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "Athletic Club",
           "played": 13,
           "won": 5,
@@ -673,20 +687,6 @@
           "points": 19,
           "goalDifference": 4,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "form": []
-        },
-        {
-          "position": 9,
-          "team": "Alavés",
-          "played": 14,
-          "won": 5,
-          "draw": 4,
-          "lost": 5,
-          "goalsFor": 20,
-          "goalsAgainst": 19,
-          "points": 19,
-          "goalDifference": 1,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "form": []
         },
         {
@@ -706,13 +706,13 @@
         {
           "position": 11,
           "team": "Espanyol",
-          "played": 14,
+          "played": 15,
           "won": 4,
-          "draw": 4,
+          "draw": 5,
           "lost": 6,
-          "goalsFor": 14,
-          "goalsAgainst": 14,
-          "points": 16,
+          "goalsFor": 16,
+          "goalsAgainst": 16,
+          "points": 17,
           "goalDifference": 0,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "form": []
@@ -851,11 +851,25 @@
     {
       "id": "bundesliga",
       "name": "Bundesliga",
-      "updatedAt": "2026-12-04T10:28:43.266Z",
+      "updatedAt": "2026-12-04T22:46:58.953Z",
       "source": "Bundesliga Resmi Veri",
       "table": [
         {
           "position": 1,
+          "team": "Bayern Münih",
+          "played": 12,
+          "won": 7,
+          "draw": 5,
+          "lost": 0,
+          "goalsFor": 31,
+          "goalsAgainst": 10,
+          "points": 26,
+          "goalDifference": 21,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "form": []
+        },
+        {
+          "position": 2,
           "team": "Borussia Dortmund",
           "played": 11,
           "won": 7,
@@ -866,20 +880,6 @@
           "points": 24,
           "goalDifference": 9,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "form": []
-        },
-        {
-          "position": 2,
-          "team": "Bayern Münih",
-          "played": 11,
-          "won": 6,
-          "draw": 5,
-          "lost": 0,
-          "goalsFor": 30,
-          "goalsAgainst": 10,
-          "points": 23,
-          "goalDifference": 20,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "form": []
         },
         {
@@ -997,14 +997,14 @@
         {
           "position": 11,
           "team": "SC Paderborn 07",
-          "played": 11,
+          "played": 12,
           "won": 3,
           "draw": 4,
-          "lost": 4,
+          "lost": 5,
           "goalsFor": 16,
-          "goalsAgainst": 16,
+          "goalsAgainst": 17,
           "points": 13,
-          "goalDifference": 0,
+          "goalDifference": -1,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "form": []
         },
@@ -1114,7 +1114,7 @@
     {
       "id": "serie-a",
       "name": "Serie A",
-      "updatedAt": "2026-12-04T10:28:43.266Z",
+      "updatedAt": "2026-12-04T22:46:58.953Z",
       "source": "Serie A Resmi Veri",
       "table": [
         {
@@ -1134,14 +1134,14 @@
         {
           "position": 2,
           "team": "AS Roma",
-          "played": 13,
+          "played": 14,
           "won": 10,
           "draw": 3,
-          "lost": 0,
+          "lost": 1,
           "goalsFor": 40,
-          "goalsAgainst": 11,
+          "goalsAgainst": 12,
           "points": 33,
-          "goalDifference": 29,
+          "goalDifference": 28,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "form": []
         },
@@ -1203,6 +1203,20 @@
         },
         {
           "position": 7,
+          "team": "Bologna",
+          "played": 14,
+          "won": 6,
+          "draw": 4,
+          "lost": 4,
+          "goalsFor": 18,
+          "goalsAgainst": 15,
+          "points": 22,
+          "goalDifference": 3,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+          "form": []
+        },
+        {
+          "position": 8,
           "team": "Juventus",
           "played": 13,
           "won": 6,
@@ -1216,7 +1230,7 @@
           "form": []
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "Napoli",
           "played": 13,
           "won": 5,
@@ -1227,20 +1241,6 @@
           "points": 19,
           "goalDifference": 5,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "form": []
-        },
-        {
-          "position": 9,
-          "team": "Bologna",
-          "played": 13,
-          "won": 5,
-          "draw": 4,
-          "lost": 4,
-          "goalsFor": 17,
-          "goalsAgainst": 15,
-          "points": 19,
-          "goalDifference": 2,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "form": []
         },
         {
@@ -1405,20 +1405,20 @@
     {
       "id": "ligue-1",
       "name": "Ligue 1",
-      "updatedAt": "2026-12-04T10:28:43.266Z",
+      "updatedAt": "2026-12-04T22:46:58.953Z",
       "source": "Ligue 1 Resmi Veri",
       "table": [
         {
           "position": 1,
           "team": "Paris Saint-Germain",
-          "played": 12,
-          "won": 9,
+          "played": 13,
+          "won": 10,
           "draw": 2,
           "lost": 1,
-          "goalsFor": 27,
+          "goalsFor": 29,
           "goalsAgainst": 12,
-          "points": 29,
-          "goalDifference": 15,
+          "points": 32,
+          "goalDifference": 17,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "form": []
         },
@@ -1537,14 +1537,14 @@
         {
           "position": 10,
           "team": "Toulouse",
-          "played": 12,
+          "played": 13,
           "won": 4,
           "draw": 5,
-          "lost": 3,
+          "lost": 4,
           "goalsFor": 19,
-          "goalsAgainst": 17,
+          "goalsAgainst": 19,
           "points": 17,
-          "goalDifference": 2,
+          "goalDifference": 0,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
           "form": []
         },
@@ -1671,14 +1671,14 @@
     {
       "position": 1,
       "team": "Galatasaray",
-      "played": 13,
-      "won": 10,
+      "played": 14,
+      "won": 11,
       "draw": 2,
       "lost": 1,
-      "goalsFor": 30,
-      "goalsAgainst": 17,
-      "points": 32,
-      "goalDifference": 13,
+      "goalsFor": 33,
+      "goalsAgainst": 19,
+      "points": 35,
+      "goalDifference": 14,
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
       "form": []
     },
@@ -1783,14 +1783,14 @@
     {
       "position": 9,
       "team": "Çaykur Rizespor",
-      "played": 13,
+      "played": 14,
       "won": 6,
       "draw": 2,
-      "lost": 5,
-      "goalsFor": 18,
-      "goalsAgainst": 18,
+      "lost": 6,
+      "goalsFor": 20,
+      "goalsAgainst": 21,
       "points": 20,
-      "goalDifference": 0,
+      "goalDifference": -1,
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
       "form": []
     },
