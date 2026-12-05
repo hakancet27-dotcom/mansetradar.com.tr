@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T18:41:56.226Z",
+  "updatedAt": "2026-12-05T22:03:34.510Z",
   "source": "Maçkolik arşiv/HTML scrape/football-data.org/Wikipedia/API-FOOTBALL/TheSportsDB",
   "defaultLeagueId": "super-lig",
   "leagues": [
     {
       "id": "super-lig",
       "name": "Süper Lig",
-      "updatedAt": "2026-12-05T18:41:56.226Z",
+      "updatedAt": "2026-12-05T22:03:34.510Z",
       "source": "TFF / Resmi Canlı Veri",
       "table": [
         {
@@ -269,7 +269,7 @@
     {
       "id": "premier-league",
       "name": "Premier League",
-      "updatedAt": "2026-12-05T18:41:56.226Z",
+      "updatedAt": "2026-12-05T22:03:34.510Z",
       "source": "Premier League Resmi Veri",
       "table": [
         {
@@ -289,13 +289,13 @@
         {
           "position": 2,
           "team": "Manchester City",
-          "played": 13,
+          "played": 14,
           "won": 8,
-          "draw": 2,
+          "draw": 3,
           "lost": 3,
-          "goalsFor": 26,
-          "goalsAgainst": 16,
-          "points": 26,
+          "goalsFor": 27,
+          "goalsAgainst": 17,
+          "points": 27,
           "goalDifference": 10,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "form": []
@@ -317,13 +317,13 @@
         {
           "position": 4,
           "team": "Brighton & Hove Albion",
-          "played": 13,
+          "played": 14,
           "won": 7,
-          "draw": 2,
+          "draw": 3,
           "lost": 4,
           "goalsFor": 26,
           "goalsAgainst": 10,
-          "points": 23,
+          "points": 24,
           "goalDifference": 16,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "form": []
@@ -344,6 +344,20 @@
         },
         {
           "position": 6,
+          "team": "Brentford",
+          "played": 14,
+          "won": 5,
+          "draw": 7,
+          "lost": 2,
+          "goalsFor": 26,
+          "goalsAgainst": 13,
+          "points": 22,
+          "goalDifference": 13,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "form": []
+        },
+        {
+          "position": 7,
           "team": "Chelsea",
           "played": 14,
           "won": 7,
@@ -357,7 +371,7 @@
           "form": []
         },
         {
-          "position": 7,
+          "position": 8,
           "team": "AFC Bournemouth",
           "played": 14,
           "won": 6,
@@ -368,20 +382,6 @@
           "points": 22,
           "goalDifference": 3,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "form": []
-        },
-        {
-          "position": 8,
-          "team": "Brentford",
-          "played": 13,
-          "won": 5,
-          "draw": 6,
-          "lost": 2,
-          "goalsFor": 25,
-          "goalsAgainst": 12,
-          "points": 21,
-          "goalDifference": 13,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "form": []
         },
         {
@@ -471,13 +471,13 @@
         {
           "position": 15,
           "team": "Nottingham Forest",
-          "played": 13,
+          "played": 14,
           "won": 3,
-          "draw": 4,
+          "draw": 5,
           "lost": 6,
           "goalsFor": 13,
           "goalsAgainst": 18,
-          "points": 13,
+          "points": 14,
           "goalDifference": -5,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "form": []
@@ -560,20 +560,20 @@
     {
       "id": "la-liga",
       "name": "La Liga",
-      "updatedAt": "2026-12-05T18:41:56.226Z",
+      "updatedAt": "2026-12-05T22:03:34.510Z",
       "source": "La Liga Resmi Veri",
       "table": [
         {
           "position": 1,
           "team": "Barcelona",
-          "played": 15,
-          "won": 14,
+          "played": 16,
+          "won": 15,
           "draw": 0,
           "lost": 1,
-          "goalsFor": 58,
-          "goalsAgainst": 17,
-          "points": 42,
-          "goalDifference": 41,
+          "goalsFor": 62,
+          "goalsAgainst": 18,
+          "points": 45,
+          "goalDifference": 44,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "form": []
         },
@@ -636,19 +636,33 @@
         {
           "position": 6,
           "team": "Real Sociedad",
-          "played": 15,
+          "played": 16,
           "won": 7,
           "draw": 1,
-          "lost": 7,
-          "goalsFor": 25,
-          "goalsAgainst": 31,
+          "lost": 8,
+          "goalsFor": 26,
+          "goalsAgainst": 34,
           "points": 22,
-          "goalDifference": -6,
+          "goalDifference": -8,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "form": []
         },
         {
           "position": 7,
+          "team": "Villarreal",
+          "played": 15,
+          "won": 6,
+          "draw": 3,
+          "lost": 6,
+          "goalsFor": 24,
+          "goalsAgainst": 20,
+          "points": 21,
+          "goalDifference": 4,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "form": []
+        },
+        {
+          "position": 8,
           "team": "Alavés",
           "played": 15,
           "won": 5,
@@ -662,7 +676,7 @@
           "form": []
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "Racing Santander",
           "played": 15,
           "won": 6,
@@ -676,7 +690,7 @@
           "form": []
         },
         {
-          "position": 9,
+          "position": 10,
           "team": "Athletic Club",
           "played": 13,
           "won": 5,
@@ -687,20 +701,6 @@
           "points": 19,
           "goalDifference": 4,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "form": []
-        },
-        {
-          "position": 10,
-          "team": "Villarreal",
-          "played": 14,
-          "won": 5,
-          "draw": 3,
-          "lost": 6,
-          "goalsFor": 21,
-          "goalsAgainst": 19,
-          "points": 18,
-          "goalDifference": 2,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "form": []
         },
         {
@@ -762,14 +762,14 @@
         {
           "position": 15,
           "team": "Celta Vigo",
-          "played": 14,
+          "played": 15,
           "won": 2,
           "draw": 7,
-          "lost": 5,
-          "goalsFor": 12,
-          "goalsAgainst": 14,
+          "lost": 6,
+          "goalsFor": 13,
+          "goalsAgainst": 18,
           "points": 13,
-          "goalDifference": -2,
+          "goalDifference": -5,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "form": []
         },
@@ -851,7 +851,7 @@
     {
       "id": "bundesliga",
       "name": "Bundesliga",
-      "updatedAt": "2026-12-05T18:41:56.226Z",
+      "updatedAt": "2026-12-05T22:03:34.510Z",
       "source": "Bundesliga Resmi Veri",
       "table": [
         {
@@ -927,19 +927,33 @@
         {
           "position": 6,
           "team": "Werder Bremen",
-          "played": 11,
+          "played": 12,
           "won": 5,
           "draw": 4,
-          "lost": 2,
-          "goalsFor": 24,
-          "goalsAgainst": 18,
+          "lost": 3,
+          "goalsFor": 25,
+          "goalsAgainst": 20,
           "points": 19,
-          "goalDifference": 6,
+          "goalDifference": 5,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "form": []
         },
         {
           "position": 7,
+          "team": "Eintracht Frankfurt",
+          "played": 12,
+          "won": 5,
+          "draw": 4,
+          "lost": 3,
+          "goalsFor": 20,
+          "goalsAgainst": 23,
+          "points": 19,
+          "goalDifference": -3,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "form": []
+        },
+        {
+          "position": 8,
           "team": "FC Augsburg",
           "played": 12,
           "won": 5,
@@ -953,7 +967,7 @@
           "form": []
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "Mainz",
           "played": 12,
           "won": 5,
@@ -964,20 +978,6 @@
           "points": 16,
           "goalDifference": 0,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "form": []
-        },
-        {
-          "position": 9,
-          "team": "Eintracht Frankfurt",
-          "played": 11,
-          "won": 4,
-          "draw": 4,
-          "lost": 3,
-          "goalsFor": 18,
-          "goalsAgainst": 22,
-          "points": 16,
-          "goalDifference": -4,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "form": []
         },
         {
@@ -1114,7 +1114,7 @@
     {
       "id": "serie-a",
       "name": "Serie A",
-      "updatedAt": "2026-12-05T18:41:56.226Z",
+      "updatedAt": "2026-12-05T22:03:34.510Z",
       "source": "Serie A Resmi Veri",
       "table": [
         {
@@ -1148,13 +1148,13 @@
         {
           "position": 3,
           "team": "Internazionale",
-          "played": 13,
+          "played": 14,
           "won": 10,
-          "draw": 2,
+          "draw": 3,
           "lost": 1,
-          "goalsFor": 36,
-          "goalsAgainst": 17,
-          "points": 32,
+          "goalsFor": 40,
+          "goalsAgainst": 21,
+          "points": 33,
           "goalDifference": 19,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "form": []
@@ -1190,13 +1190,13 @@
         {
           "position": 6,
           "team": "Frosinone",
-          "played": 13,
+          "played": 14,
           "won": 7,
-          "draw": 2,
+          "draw": 3,
           "lost": 4,
-          "goalsFor": 28,
-          "goalsAgainst": 20,
-          "points": 23,
+          "goalsFor": 32,
+          "goalsAgainst": 24,
+          "points": 24,
           "goalDifference": 8,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "form": []
@@ -1232,14 +1232,14 @@
         {
           "position": 9,
           "team": "Napoli",
-          "played": 13,
+          "played": 14,
           "won": 5,
           "draw": 4,
-          "lost": 4,
+          "lost": 5,
           "goalsFor": 19,
-          "goalsAgainst": 14,
+          "goalsAgainst": 15,
           "points": 19,
-          "goalDifference": 5,
+          "goalDifference": 4,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "form": []
         },
@@ -1316,14 +1316,14 @@
         {
           "position": 15,
           "team": "Lecce",
-          "played": 13,
-          "won": 3,
+          "played": 14,
+          "won": 4,
           "draw": 1,
           "lost": 9,
-          "goalsFor": 13,
+          "goalsFor": 14,
           "goalsAgainst": 27,
-          "points": 10,
-          "goalDifference": -14,
+          "points": 13,
+          "goalDifference": -13,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "form": []
         },
@@ -1405,7 +1405,7 @@
     {
       "id": "ligue-1",
       "name": "Ligue 1",
-      "updatedAt": "2026-12-05T18:41:56.226Z",
+      "updatedAt": "2026-12-05T22:03:34.510Z",
       "source": "Ligue 1 Resmi Veri",
       "table": [
         {
@@ -1425,19 +1425,33 @@
         {
           "position": 2,
           "team": "Paris FC",
-          "played": 12,
+          "played": 13,
           "won": 7,
-          "draw": 2,
+          "draw": 3,
           "lost": 3,
           "goalsFor": 21,
           "goalsAgainst": 11,
-          "points": 23,
+          "points": 24,
           "goalDifference": 10,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
           "form": []
         },
         {
           "position": 3,
+          "team": "AS Monaco",
+          "played": 13,
+          "won": 6,
+          "draw": 5,
+          "lost": 2,
+          "goalsFor": 19,
+          "goalsAgainst": 14,
+          "points": 23,
+          "goalDifference": 5,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+          "form": []
+        },
+        {
+          "position": 4,
           "team": "Lille",
           "played": 13,
           "won": 6,
@@ -1451,7 +1465,7 @@
           "form": []
         },
         {
-          "position": 4,
+          "position": 5,
           "team": "Marseille",
           "played": 12,
           "won": 7,
@@ -1465,7 +1479,7 @@
           "form": []
         },
         {
-          "position": 5,
+          "position": 6,
           "team": "Brest",
           "played": 12,
           "won": 6,
@@ -1479,7 +1493,7 @@
           "form": []
         },
         {
-          "position": 6,
+          "position": 7,
           "team": "Nice",
           "played": 12,
           "won": 6,
@@ -1493,7 +1507,7 @@
           "form": []
         },
         {
-          "position": 7,
+          "position": 8,
           "team": "Lyon",
           "played": 12,
           "won": 6,
@@ -1507,35 +1521,35 @@
           "form": []
         },
         {
-          "position": 8,
-          "team": "AS Monaco",
-          "played": 12,
-          "won": 5,
-          "draw": 5,
-          "lost": 2,
-          "goalsFor": 17,
-          "goalsAgainst": 13,
-          "points": 20,
-          "goalDifference": 4,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-          "form": []
-        },
-        {
           "position": 9,
-          "team": "Lens",
-          "played": 12,
+          "team": "Lorient",
+          "played": 13,
           "won": 5,
-          "draw": 2,
-          "lost": 5,
-          "goalsFor": 23,
-          "goalsAgainst": 18,
-          "points": 17,
-          "goalDifference": 5,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+          "draw": 4,
+          "lost": 4,
+          "goalsFor": 12,
+          "goalsAgainst": 11,
+          "points": 19,
+          "goalDifference": 1,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
           "form": []
         },
         {
           "position": 10,
+          "team": "Lens",
+          "played": 13,
+          "won": 5,
+          "draw": 2,
+          "lost": 6,
+          "goalsFor": 23,
+          "goalsAgainst": 19,
+          "points": 17,
+          "goalDifference": 4,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+          "form": []
+        },
+        {
+          "position": 11,
           "team": "Toulouse",
           "played": 13,
           "won": 4,
@@ -1549,7 +1563,7 @@
           "form": []
         },
         {
-          "position": 11,
+          "position": 12,
           "team": "Stade Rennais",
           "played": 12,
           "won": 5,
@@ -1563,29 +1577,15 @@
           "form": []
         },
         {
-          "position": 12,
-          "team": "Lorient",
-          "played": 12,
-          "won": 4,
-          "draw": 4,
-          "lost": 4,
-          "goalsFor": 10,
-          "goalsAgainst": 11,
-          "points": 16,
-          "goalDifference": -1,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-          "form": []
-        },
-        {
           "position": 13,
           "team": "Le Mans",
-          "played": 12,
+          "played": 13,
           "won": 3,
-          "draw": 5,
+          "draw": 6,
           "lost": 4,
           "goalsFor": 17,
           "goalsAgainst": 22,
-          "points": 14,
+          "points": 15,
           "goalDifference": -5,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
           "form": []
@@ -1593,14 +1593,14 @@
         {
           "position": 14,
           "team": "Strasbourg",
-          "played": 12,
+          "played": 13,
           "won": 4,
           "draw": 1,
-          "lost": 7,
+          "lost": 8,
           "goalsFor": 21,
-          "goalsAgainst": 24,
+          "goalsAgainst": 26,
           "points": 13,
-          "goalDifference": -3,
+          "goalDifference": -5,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
           "form": []
         },
@@ -1635,28 +1635,28 @@
         {
           "position": 17,
           "team": "Angers",
-          "played": 12,
+          "played": 13,
           "won": 2,
           "draw": 2,
-          "lost": 8,
-          "goalsFor": 11,
-          "goalsAgainst": 28,
+          "lost": 9,
+          "goalsFor": 12,
+          "goalsAgainst": 30,
           "points": 8,
-          "goalDifference": -17,
+          "goalDifference": -18,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
           "form": []
         },
         {
           "position": 18,
           "team": "Le Havre AC",
-          "played": 12,
-          "won": 0,
+          "played": 13,
+          "won": 1,
           "draw": 2,
           "lost": 10,
-          "goalsFor": 11,
+          "goalsFor": 12,
           "goalsAgainst": 28,
-          "points": 2,
-          "goalDifference": -17,
+          "points": 5,
+          "goalDifference": -16,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
           "form": []
         }
