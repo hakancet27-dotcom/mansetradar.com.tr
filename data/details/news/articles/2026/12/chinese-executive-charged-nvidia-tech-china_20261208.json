@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:chinese-executive-charged-nvidia-tech-china_20261208",
+    "slug": "chinese-executive-charged-nvidia-tech-china_20261208",
+    "title": "Chinese Electronics Executive Charged in Nvidia Chip Diversion Scheme",
+    "summary": "Federal prosecutors have filed a superseding indictment charging a Chinese electronics executive with conspiring to illegally divert high-tech computer servers containing advanced Nvidia chips to China in violation of U.S. export control laws.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "08.12.2026 22:35",
+    "date_iso": "2026-12-08",
+    "published_at": "2026-12-08T22:35:27+03:00",
+    "url": "/news/articles/2026/12/chinese-executive-charged-nvidia-tech-china_20261208/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/chinese-executive-charged-nvidia-tech-china_20261208/",
+    "detail_json_url": "/data/details/news/articles/2026/12/chinese-executive-charged-nvidia-tech-china_20261208.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/chinese-executive-charged-nvidia-tech-china_20261208.webp",
+    "image_alt": "Advanced computer server racks in a high-tech data center.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/chinese-executive-charged-nvidia-tech-china_20261208.webp",
+      "alt": "Advanced computer server racks in a high-tech data center."
+    },
+    "source_name": "Home - CBSNews.com",
+    "source_url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+    "tags": [
+      "Nvidia",
+      "U.S. Justice Department",
+      "Export Controls",
+      "Semiconductors",
+      "China Technology"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Federal Indictment Targets Chinese Electronics Executive</h2> <p>The U.S. Justice Department unveiled a superseding indictment on Tuesday charging Shuwei Shao, a Chinese electronics executive, with orchestrating a conspiracy to divert advanced computer servers equipped with Nvidia chips to China. According to federal prosecutors in the Southern District of New York, Shao worked alongside Singapore-based data center company Megaspeed to finance server purchases and coordinate shipments, deceiving U.S. authorities regarding the final destination of the technology.</p> <p>Prosecutors allege that Shao operated on behalf of Megaspeed, which sits at the center of an unfolding scandal involving Nvidia CEO Jensen Huang. While Huang previously testified before the Senate Banking Committee that he did not believe Megaspeed diverted chips to China, the new indictment represents the Justice Department's strongest assertion yet that the company unlawfully smuggled advanced hardware. Megaspeed has denied wrongdoing, and authorities also noted that Shao separately owns a firm developing components for Chinese missile and radar systems.</p> <h2>Key Allegations in Semiconductor Smuggling Case</h2> <ul> <li>Shuwei Shao allegedly conspired with previously charged defendants to deceive U.S. authorities and procure servers for Megaspeed customers in China.</li> <li>The broader federal investigation initially launched in March targets an illegal scheme to divert over $2.5 billion of Nvidia technology overseas.</li> <li>Other co-defendants linked to the case include Yih-Shyan Liaw and Ruei-Tsang Chang from Super Micro Computer Inc., alongside Ting-Wei Sun, who pleaded guilty earlier this year.</li> </ul> <h2>Export Controls and Industrywide Compliance Impact</h2> <p>The expanding federal case highlights the rigorous scrutiny facing U.S. technology manufacturers and international data center operators amid strict export control regulations designed to restrict China's access to cutting-edge artificial intelligence hardware. Investigators claim that earlier phases of the smuggling operation involved misrepresenting final delivery locations in southeast Asia to bypass American oversight.</p> <p>As the legal proceedings advance, Nvidia has maintained that it is fully cooperating with the U.S. government and law enforcement agencies to assist in the ongoing investigation. The involvement of multiple international firms and executives underscores the complex compliance challenges facing semiconductor suppliers as authorities crack down on illicit technology transfers.</p>",
+    "meta_title": "Chinese Executive Indicted in Nvidia Tech Smuggling to China",
+    "meta_description": "Federal prosecutors file a superseding indictment against a Chinese executive for allegedly conspiring to divert advanced Nvidia servers to China.",
+    "spot": "Federal prosecutors have filed a superseding indictment charging a Chinese electronics executive with conspiring to illegally divert high-tech computer servers containing advanced Nvidia chips to China in violation of U.S. export control laws.",
+    "word_count": 344,
+    "reading_time_minutes": 2,
+    "discover_titles": [
+      "Chinese Executive Charged in Major Nvidia Chip Smuggling Case",
+      "DOJ Files New Indictment Over Illegal Nvidia Tech Transfers to China",
+      "Executive Accused of Diverting Advanced AI Servers to Chinese Buyers"
+    ],
+    "visual_keywords": [
+      "Nvidia server hardware",
+      "U.S. Department of Justice seal",
+      "microchips and technology servers",
+      "federal courthouse building"
+    ]
+  }
+}
