@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "articles/2026/12:microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209",
+    "slug": "microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209",
+    "title": "Microsoft Yazılımında Kritik Zafiyet: Siber Güvenlik Başkanlığı'ndan Acil Kod Çağrısı",
+    "summary": "Siber Güvenlik Başkanlığı, Microsoft yazılımında 'NemesIIS' adı verilen ve CVE-2026-142748 koduyla bilinen kritik bir uzaktan kod çalıştırma zafiyeti tespit edildiğini duyurarak kurum ve kuruluşlara acil güvenlik çağrısında bulundu.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "Turkey",
+    "language": "tr",
+    "language_label": "Turkish",
+    "section": "articles",
+    "section_name": "Haberler",
+    "url_prefix": "articles/2026/12",
+    "date": "09.12.2026 23:45",
+    "date_iso": "2026-12-09",
+    "published_at": "2026-12-09T23:45:56+03:00",
+    "url": "/articles/2026/12/microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209/",
+    "canonical_url": "https://mansetradar.com.tr/articles/2026/12/microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209/",
+    "detail_json_url": "/data/details/articles/2026/12/microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209.json",
+    "image_url": "https://mansetradar.com.tr/articles/2026/12/images/microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209.webp",
+    "image_alt": "Siber Güvenlik Başkanlığı Microsoft güvenlik açığı uyarısı",
+    "image": {
+      "url": "https://mansetradar.com.tr/articles/2026/12/images/microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209.webp",
+      "alt": "Siber Güvenlik Başkanlığı Microsoft güvenlik açığı uyarısı"
+    },
+    "source_name": "Milliyet",
+    "source_url": "https://www.milliyet.com.tr/gundem/microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri-7718325",
+    "tags": [
+      "Microsoft",
+      "Siber Güvenlik Başkanlığı",
+      "NemesIIS",
+      "Siber Güvenlik",
+      "Teknoloji Haberleri"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>NemesIIS Kod Adıyla Kritik Zafiyet Alarmları</h2><p>Siber Güvenlik Başkanlığı tarafından yapılan son dakika açıklamasına göre, Microsoft yazılımında NemesIIS olarak adlandırılan kritik seviyede bir uzaktan kod çalıştırma zafiyeti tespit edildi. CVE-2026-142748 koduyla kayıt altına alınan bu güvenlik açığının, özellikle internet üzerinden erişilebilen ASP.NET tabanlı IIS sunucularını hedef aldığı belirtildi. Yetkililer, söz konusu zafiyetin istismar edilmesi durumunda kimlik doğrulamaya gerek duyulmaksızın yetkisiz kod çalıştırılabileceğini vurguladı.</p><p>Olası risklerin erken tespiti ve etkilerin sınırlandırılması amacıyla ulusal ölçekte geniş kapsamlı güvenlik taramaları başlatıldı. İlgili tüm kurum ve kuruluşlara acil güvenlik bildirimleri iletilirken, dijital altyapıların korunması için operasyonel önlemler devreye sokuldu.</p><h2>Kurumlar ve Sektör İçin Alınması Gereken Acil Önlemler</h2><ul><li>Kamu kurumları, kritik altyapı işletmecileri ve özel sektör kuruluşları zafiyetten etkilenen sunucularını acilen tespit etmelidir.</li><li>Microsoft tarafından yayımlanan resmi güvenlik güncellemeleri hızlı bir şekilde sistemlere uygulanmalıdır.</li><li>Sistem kayıtları geriye dönük olarak incelenmeli ve tespit edilen şüpheli bulgular derhal Siber Güvenlik Başkanlığına bildirilmelidir.</li></ul><h2>Ulusal Altyapı Güvenliği İçin Koordinasyon Sürüyor</h2><p>Türkiye'nin dijital altyapılarının güvenliğini artırmak ve kritik hizmetlerin kesintisiz sürdürülebilmesini sağlamak adına ulusal düzeyde koordinasyon aralıksız devam ediyor. Siber Güvenlik Başkanlığı, önleyici güvenlik çalışmalarının kararlılıkla sürdürüldüğünü belirterek paydaşların duyarlı olmasını istedi. Uzmanlar, özellikle internet açık sunucularda yapılabilecek gecikmelerin büyük operasyonel riskler doğurabileceğine dikkat çekiyor.</p>",
+    "meta_title": "Microsoft IIS Sunucularında Kritik Açık: Acil Güncelleme Çağrısı",
+    "meta_description": "Siber Güvenlik Başkanlığı, Microsoft yazılımındaki NemesIIS kritik zafiyeti için acil uyarıda bulundu. ASP.NET sunucular risk altında.",
+    "spot": "Siber Güvenlik Başkanlığı, Microsoft yazılımında 'NemesIIS' adı verilen ve CVE-2026-142748 koduyla bilinen kritik bir uzaktan kod çalıştırma zafiyeti tespit edildiğini duyurarak kurum ve kuruluşlara acil güvenlik çağrısında bulundu.",
+    "word_count": 196,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "Microsoft yazılımında kritik zafiyet: Acil tarama başlatıldı",
+      "Siber Güvenlik Başkanlığı'ndan Microsoft açığı için acil çağrı",
+      "NemesIIS zafiyeti nedir? ASP.NET sunucular için kritik uyarı"
+    ],
+    "visual_keywords": [
+      "cyber security server room",
+      "microsoft software vulnerability warning",
+      "network security matrix code",
+      "siber guvenlik baskanligi"
+    ]
+  }
+}

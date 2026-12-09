@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "articles/2026/12:siber-guvenlik-baskanligindan-kritik-nemesiis-uyarisi-tarama-baslatildi_20261209",
+    "slug": "siber-guvenlik-baskanligindan-kritik-nemesiis-uyarisi-tarama-baslatildi_20261209",
+    "title": "Siber Güvenlik Başkanlığı'ndan NemesIIS Açığı İçin Ülke Genelinde Tarama",
+    "summary": "Siber Güvenlik Başkanlığı, Microsoft'un .NET Framework altyapısındaki ASP.NET uygulamalarını etkileyen kritik 'NemesIIS' güvenlik açığı (CVE-2026-142748) nedeniyle ülke genelinde kapsamlı tarama başlattı ve acil güncelleme çağrısında bulundu.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "Turkey",
+    "language": "tr",
+    "language_label": "Turkish",
+    "section": "articles",
+    "section_name": "Haberler",
+    "url_prefix": "articles/2026/12",
+    "date": "09.12.2026 23:45",
+    "date_iso": "2026-12-09",
+    "published_at": "2026-12-09T23:45:52+03:00",
+    "url": "/articles/2026/12/siber-guvenlik-baskanligindan-kritik-nemesiis-uyarisi-tarama-baslatildi_20261209/",
+    "canonical_url": "https://mansetradar.com.tr/articles/2026/12/siber-guvenlik-baskanligindan-kritik-nemesiis-uyarisi-tarama-baslatildi_20261209/",
+    "detail_json_url": "/data/details/articles/2026/12/siber-guvenlik-baskanligindan-kritik-nemesiis-uyarisi-tarama-baslatildi_20261209.json",
+    "image_url": "https://mansetradar.com.tr/articles/2026/12/images/siber-guvenlik-baskanligindan-kritik-nemesiis-uyarisi-tarama-baslatildi_20261209.webp",
+    "image_alt": "Siber güvenlik operasyon merkezinde sunucu taraması yapan uzmanlar",
+    "image": {
+      "url": "https://mansetradar.com.tr/articles/2026/12/images/siber-guvenlik-baskanligindan-kritik-nemesiis-uyarisi-tarama-baslatildi_20261209.webp",
+      "alt": "Siber güvenlik operasyon merkezinde sunucu taraması yapan uzmanlar"
+    },
+    "source_name": "ntv.com.tr",
+    "source_url": "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-1754743",
+    "tags": [
+      "Siber Güvenlik Başkanlığı",
+      "NemesIIS",
+      "Güvenlik Açığı",
+      "Microsoft",
+      "Teknoloji Haberleri"
+    ],
+    "quality_score": 76,
+    "review_status": "published",
+    "content_html": "<h2>NemesIIS Güvenlik Açığı Nedeniyle Kapsamlı Tarama</h2><p>Siber Güvenlik Başkanlığı, Microsoft altyapısında çalışan uygulamaları hedef alan kritik bir güvenlik açığı tespit edilmesi sonrasında harekete geçti. \"NemesIIS\" olarak adlandırılan ve CVE-2026-142748 koduyla kayıt altına alınan bu güvenlik açığının, özellikle internet üzerinden erişilebilen ASP.NET tabanlı IIS sunucularında çok ciddi riskler barındırdığı açıklandı. Başkanlık tarafından yapılan değerlendirmede, söz konusu açığın kötü niyetli kişilerce istismar edilmesi durumunda saldırganların kimlik doğrulamasına bile gerek duymadan sistemlerde yetkisiz kod çalıştırabileceği vurgulandı.</p><p>Oluşabilecek siber risklerin erken aşamada tespit edilmesi ve potansiyel zararların en aza indirilmesi amacıyla ülke genelinde acil güvenlik taramaları başlatıldı. İlgili tüm kurum ve kuruluşlara kritik güvenlik bildirimlerinin hızla iletildiği kaydedildi.</p><h2>Kurumlar İçin Alınan Kritik Güvenlik Önlemleri</h2><ul><li>Kamu kurumları, kritik altyapı işletmecileri ve özel sektör kuruluşlarına etkilenen sunucuların tespiti için acil çağrı yapıldı.</li><li>Microsoft tarafından yayımlanan resmi güvenlik güncellemelerinin vakit kaybetmeksizin uygulanması istendi.</li><li>Kurumların sistem kayıtlarını geriye dönük olarak detaylı incelemeleri ve şüpheli bulguları Başkanlığa bildirmeleri talep edildi.</li></ul><h2>Ulusal Düzeyde Koordinasyon ve Kesintisiz Güvenlik</h2><p>Dijital altyapıların güvenliğinin sağlanması ve kritik kamu hizmetlerinin hiçbir kesintiye uğramadan sürdürülebilmesi adına ulusal düzeyde yoğun bir koordinasyon yürütülüyor. Önleyici güvenlik çalışmalarının kararlılıkla devam ettiği belirtilirken, yetkililer kurumların siber tehditlere karşı son derece dikkatli olması gerektiğini hatırlattı. Yapılan uyarılar doğrultusunda, tüm ilgili paydaşların sistemlerini hızla gözden geçirmesi ve gerekli yama çalışmalarını tamamlaması bekleniyor.</p>",
+    "meta_title": "Siber Güvenlik Başkanlığı'ndan Kritik NemesIIS Güvenlik Açığı Uyarısı",
+    "meta_description": "Siber Güvenlik Başkanlığı, Microsoft altyapısını etkileyen NemesIIS açığı nedeniyle ülke genelinde güvenlik taraması başlattı, acil güncelleme çağrısı yaptı.",
+    "spot": "Siber Güvenlik Başkanlığı, Microsoft'un .NET Framework altyapısındaki ASP.NET uygulamalarını etkileyen kritik 'NemesIIS' güvenlik açığı (CVE-2026-142748) nedeniyle ülke genelinde kapsamlı tarama başlattı ve acil güncelleme çağrısında bulundu.",
+    "word_count": 211,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "Siber Güvenlik Başkanlığı'ndan Kritik NemesIIS Uyarısı",
+      "Microsoft Altyapısındaki Açık İçin Ülke Genelinde Tarama",
+      "CVE-2026-142748 Kodlu Güvenlik Açığına Karşı Acil Önlem"
+    ],
+    "visual_keywords": [
+      "cyber security operations center",
+      "server room security",
+      "digital network monitoring",
+      "technology security warning"
+    ]
+  }
+}
