@@ -2,13 +2,52 @@
   "meta": {
     "site": "mansetradar.com.tr",
     "site_url": "https://mansetradar.com.tr",
-    "generated_at": "2026-12-10T00:00:00+00:00",
-    "article_count": 4613,
+    "generated_at": "2026-12-11T00:00:00+00:00",
+    "article_count": 4634,
     "schema_version": 2,
     "category_slug": "teknoloji",
     "type": "category"
   },
   "articles": [
+    {
+      "id": "articles/2026/12:getty-images-stability-ai-telif-davasi-temyiz-reddi_20261210",
+      "slug": "getty-images-stability-ai-telif-davasi-temyiz-reddi_20261210",
+      "title": "Getty Images'in Stability AI Temyiz Başvurusu Reddedildi",
+      "summary": "İngiltere Temyiz Mahkemesi, görsel arşivi devi Getty Images'in yapay zeka şirketi Stability AI'ın Stable Diffusion modeline karşı yaptığı telif hakkı temyiz başvurusunu reddederek alt mahkeme kararını onadı.",
+      "category": "Teknoloji",
+      "category_slug": "teknoloji",
+      "topic_slug": "teknoloji",
+      "topic_label": "Teknoloji",
+      "country": "Turkey",
+      "language": "tr",
+      "language_label": "Turkish",
+      "section": "articles",
+      "section_name": "Haberler",
+      "url_prefix": "articles/2026/12",
+      "date": "11.12.2026 01:31",
+      "date_iso": "2026-12-11",
+      "published_at": "2026-12-11T01:31:47+03:00",
+      "url": "/articles/2026/12/getty-images-stability-ai-telif-davasi-temyiz-reddi_20261210/",
+      "canonical_url": "https://mansetradar.com.tr/articles/2026/12/getty-images-stability-ai-telif-davasi-temyiz-reddi_20261210/",
+      "detail_json_url": "/data/details/articles/2026/12/getty-images-stability-ai-telif-davasi-temyiz-reddi_20261210.json",
+      "image_url": "https://mansetradar.com.tr/articles/2026/12/images/getty-images-stability-ai-telif-davasi-temyiz-reddi_20261210.webp",
+      "image_alt": "Getty Images ve yapay zeka telif davası duruşma salonu konsept görseli",
+      "image": {
+        "url": "https://mansetradar.com.tr/articles/2026/12/images/getty-images-stability-ai-telif-davasi-temyiz-reddi_20261210.webp",
+        "alt": "Getty Images ve yapay zeka telif davası duruşma salonu konsept görseli"
+      },
+      "source_name": "Anadolu Ajansı Güncel Haberler",
+      "source_url": "https://www.aa.com.tr/tr/dunya/getty-imagesin-ingilterede-yapay-zeka-sirketine-karsi-telif-davasinda-temyiz-basvurusu-reddedildi/4155119",
+      "tags": [
+        "Getty Images",
+        "Stability AI",
+        "Yapay Zeka",
+        "Telif Hakkı",
+        "İngiltere"
+      ],
+      "quality_score": 86,
+      "review_status": "published"
+    },
     {
       "id": "articles/2026/12:microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209",
       "slug": "microsoft-yaziliminda-guvenlik-acigi-siber-guvenlik-baskanligindan-acil-cagri_20261209",
