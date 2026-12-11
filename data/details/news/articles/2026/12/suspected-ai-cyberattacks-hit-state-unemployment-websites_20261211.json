@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:suspected-ai-cyberattacks-hit-state-unemployment-websites_20261211",
+    "slug": "suspected-ai-cyberattacks-hit-state-unemployment-websites_20261211",
+    "title": "Suspected AI Cyberattacks Force State Unemployment System Outages",
+    "summary": "Unemployment websites and underlying systems across at least 17 states faced outages and protective shutdowns following suspected artificial intelligence cyberattacks that began in early December.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "11.12.2026 03:14",
+    "date_iso": "2026-12-11",
+    "published_at": "2026-12-11T03:14:37+03:00",
+    "url": "/news/articles/2026/12/suspected-ai-cyberattacks-hit-state-unemployment-websites_20261211/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/suspected-ai-cyberattacks-hit-state-unemployment-websites_20261211/",
+    "detail_json_url": "/data/details/news/articles/2026/12/suspected-ai-cyberattacks-hit-state-unemployment-websites_20261211.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/suspected-ai-cyberattacks-hit-state-unemployment-websites_20261211.webp",
+    "image_alt": "Computer monitor displaying digital security alerts and network warnings.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/suspected-ai-cyberattacks-hit-state-unemployment-websites_20261211.webp",
+      "alt": "Computer monitor displaying digital security alerts and network warnings."
+    },
+    "source_name": "Home - CBSNews.com",
+    "source_url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+    "tags": [
+      "cyberattacks",
+      "unemployment",
+      "artificial intelligence",
+      "state websites",
+      "security breach"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Widespread Outages Hit State Unemployment Portals</h2> <p>Unemployment websites and underlying systems for several states experienced significant outages as officials responded to potential security threats. Portals for states including Maryland, Texas, New Jersey, Kansas, Pennsylvania, South Dakota, South Carolina, and Wisconsin were either completely offline or posted notices stating they were temporarily unavailable. A government official reported that artificial intelligence cyberattacks targeted the unemployment systems of at least 17 states over a six-day period starting December 4, prompting at least seven states to proactively take their portals offline.</p> <p>State leaders and labor departments moved quickly to secure their infrastructure. Maryland Gov. Wes Moore acknowledged the widespread disruptions across multiple states, while the Maryland Department of Labor noted its BEACON system was taken offline to protect user data. Similarly, Wisconsin officials temporarily suspended their unemployment insurance portal to safeguard claimant information following reports of malicious actors attempting to infiltrate state systems.</p> <h2>Key Facts Regarding the Cybersecurity Incidents</h2> <ul> <li>At least 17 state unemployment systems have been impacted by suspected AI-driven cyberattacks since December 4.</li> <li>At least seven states voluntarily took their online portals offline to protect sensitive user data and claimant information.</li> <li>Officials observed suspicious activity including spikes in claims from deceased individuals and unusual changes to email and banking details.</li> </ul> <h2>Security Measures and Ongoing Investigations</h2> <p>The U.S. Labor Department was briefed on the unfolding situation during a meeting with state representatives, where the scope of the AI-powered attacks was detailed. Investigators noted that the malicious activity involved unusual spikes in unemployment insurance claims filed under the names of deceased people, alongside an abnormal volume of unauthorized changes to claimants' personal email and banking information. The exact tactics and automated methods varied by jurisdiction.</p> <p>Despite the website outages and precautionary shutdowns, IT staffers worked intensively to restore system access while ensuring ongoing claims continued to be processed safely. As investigations continued into Thursday morning, federal and state authorities had not yet publicly identified who was definitively behind the coordinated cyberattacks.</p>",
+    "meta_title": "State Unemployment Websites Hit by Suspected AI Cyberattacks",
+    "meta_description": "Multiple state unemployment websites experienced outages following suspected artificial intelligence cyberattacks affecting at least 17 states.",
+    "spot": "Unemployment websites and underlying systems across at least 17 states faced outages and protective shutdowns following suspected artificial intelligence cyberattacks that began in early December.",
+    "word_count": 328,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "State Unemployment Systems Hit by Suspected AI Cyberattacks",
+      "Outages Strike Unemployment Portals Across Multiple States",
+      "Officials Respond to Cybersecurity Incidents on Labor Sites"
+    ],
+    "visual_keywords": [
+      "cybersecurity",
+      "computer screen code",
+      "government building",
+      "state seal",
+      "technology failure"
+    ]
+  }
+}
