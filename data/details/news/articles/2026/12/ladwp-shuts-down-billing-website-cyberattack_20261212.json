@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:ladwp-shuts-down-billing-website-cyberattack_20261212",
+    "slug": "ladwp-shuts-down-billing-website-cyberattack_20261212",
+    "title": "LADWP Shuts Down Billing Website After Attempted Cyberattack",
+    "summary": "The Los Angeles Department of Water and Power has temporarily taken its online billing website offline following an attempted cyberattack detected by cybersecurity teams.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "12.12.2026 03:33",
+    "date_iso": "2026-12-12",
+    "published_at": "2026-12-12T03:33:54+03:00",
+    "url": "/news/articles/2026/12/ladwp-shuts-down-billing-website-cyberattack_20261212/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/ladwp-shuts-down-billing-website-cyberattack_20261212/",
+    "detail_json_url": "/data/details/news/articles/2026/12/ladwp-shuts-down-billing-website-cyberattack_20261212.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/ladwp-shuts-down-billing-website-cyberattack_20261212.webp",
+    "image_alt": "LADWP headquarters building in Los Angeles",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/ladwp-shuts-down-billing-website-cyberattack_20261212.webp",
+      "alt": "LADWP headquarters building in Los Angeles"
+    },
+    "source_name": "California",
+    "source_url": "https://www.latimes.com/california/story/2026-12-11/ladwp-shuts-down-billing-website-after-attempted-cyberattack",
+    "tags": [
+      "LADWP",
+      "Cyberattack",
+      "Los Angeles",
+      "Utility Security"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>LADWP Takes Customer Portal Offline</h2><p>The online login portal utilized by millions of residents in Los Angeles to view and pay their utility bills was taken offline following an attempted cyberattack, according to a statement released by the Los Angeles Department of Water and Power (LADWP) on Thursday. Cybersecurity personnel observed attempted malicious activity targeting the customer self-service portal on December 6th and promptly removed the affected servers from service to mitigate potential risks.</p><p>The self-service portal, commonly known as the \"My Account\" section of the official website, was disabled strictly as a precautionary measure. This action allows LADWP teams to thoroughly investigate the incident and further strengthen digital safeguards protecting utility infrastructure. By Friday afternoon, the website remained offline, automatically redirecting visiting customers to a maintenance notice.</p><h2>Security Measures and Customer Impact</h2><ul><li>Cybersecurity teams observed attempted malicious activity on the customer self-service portal on December 6th and removed affected servers.</li><li>LADWP confirmed there is no evidence of unauthorized access to customer information, and account or credit card data remain uncompromised.</li><li>Utility officials advised users to conduct all necessary account operations by calling customer service while the website remains down.</li></ul><h2>Utility Operations Amid Portal Outage</h2><p>As the digital billing portal remains unavailable, LADWP has shifted standard operations to alternative communication channels, instructing users to complete necessary transactions and account management tasks over the phone. Utility representatives emphasized that safeguarding consumer data remains a top operational priority throughout the ongoing investigation and system fortification process.</p><p>The rapid response by LADWP cybersecurity professionals highlights the persistent digital threats facing critical municipal infrastructure providers. While online self-service features stay temporarily suspended, the utility continues to monitor systems closely to ensure complete operational security before restoring public access to the customer portal.</p>",
+    "meta_title": "LADWP Shuts Down Customer Billing Portal Following Cyber Threat",
+    "meta_description": "The Los Angeles Department of Water and Power took its online billing website offline after detecting suspicious activity on its customer self-service portal.",
+    "spot": "The Los Angeles Department of Water and Power has temporarily taken its online billing website offline following an attempted cyberattack detected by cybersecurity teams.",
+    "word_count": 288,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "LADWP Shuts Down Online Billing Portal After Cyberattack Attempt",
+      "Los Angeles Utility Offline: LADWP Responds to Cyber Activity",
+      "LADWP Takes 'My Account' Portal Offline Amid Security Check"
+    ],
+    "visual_keywords": [
+      "LADWP building Los Angeles",
+      "computer security data center",
+      "cyber threat warning screen",
+      "utility bill payment center"
+    ]
+  }
+}
