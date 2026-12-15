@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:ice-bay-area-arrests-heart-emoji-warrants_20261215",
+    "slug": "ice-bay-area-arrests-heart-emoji-warrants_20261215",
+    "title": "ICE Agents Used Microsoft Teams Heart Emojis Instead of Warrants for Bay Area Arrests",
+    "summary": "According to court testimony, US Immigration and Customs Enforcement officers in the San Francisco Bay Area detained immigrants after vehicle stops based on supervisors' heart reactions in Microsoft Teams chats rather than formal warrants.",
+    "category": "Dünya",
+    "category_slug": "dunya",
+    "topic_slug": "dunya",
+    "topic_label": "Dünya",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "15.12.2026 06:40",
+    "date_iso": "2026-12-15",
+    "published_at": "2026-12-15T06:40:55+03:00",
+    "url": "/news/articles/2026/12/ice-bay-area-arrests-heart-emoji-warrants_20261215/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/ice-bay-area-arrests-heart-emoji-warrants_20261215/",
+    "detail_json_url": "/data/details/news/articles/2026/12/ice-bay-area-arrests-heart-emoji-warrants_20261215.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/ice-bay-area-arrests-heart-emoji-warrants_20261215.webp",
+    "image_alt": "Courtroom and digital communication concept depicting ICE investigation testimony.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/ice-bay-area-arrests-heart-emoji-warrants_20261215.webp",
+      "alt": "Courtroom and digital communication concept depicting ICE investigation testimony."
+    },
+    "source_name": "US news | The Guardian",
+    "source_url": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants",
+    "tags": [
+      "ICE",
+      "San Francisco Bay Area",
+      "Immigration",
+      "Microsoft Teams",
+      "Legal Proceedings"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Court Testimony Reveals Microsoft Teams Approval Process</h2><p>US Immigration and Customs Enforcement officers in the San Francisco Bay Area relied on informal digital approvals rather than formal legal warrants to detain individuals during traffic stops, according to recent court testimony. Officers explained that supervisors utilized heart emoji reactions on Microsoft Teams to greenlight detentions after reviewing identification photos sent from the field.</p><p>The revelation emerged during legal proceedings examining operational tactics deployed by federal immigration agents across the region. Testimony showed that formal arrest orders were occasionally issued only after the physical detentions had already taken place based on the digital chat approvals.</p><h2>Operational Workflow of Random Vehicle Stops</h2><ul><li>Officers testified they targeted vehicles at random before asking office teams to run license plates and check owner records.</li><li>If vehicle owners lacked legal status or had prior immigration records, officers initiated traffic stops and photographed IDs of all occupants.</li><li>Photos of the vehicle occupants were sent back via Microsoft Teams for supervisors to evaluate and react to using heart emojis.</li></ul><h2>Implications for Federal Immigration Enforcement Tactics</h2><p>The reliance on messaging app reactions to authorize field detentions highlights unorthodox internal procedures within federal enforcement operations. Legal observers and civil rights advocates are expected to scrutinize the admissibility of evidence gathered through these informal supervisory channels during upcoming court hearings.</p><p>The case draws heightened attention to the methods utilized by ICE personnel during routine vehicle stops in the San Francisco Bay Area, shedding light on the digital communication tools integrated into daily enforcement strategies.</p>",
+    "meta_title": "ICE Agents Used Microsoft Teams Heart Emojis for Bay Area Arrests",
+    "meta_description": "Court testimony reveals ICE officers in the San Francisco Bay Area detained immigrants following vehicle stops based on Microsoft Teams heart reactions.",
+    "spot": "According to court testimony, US Immigration and Customs Enforcement officers in the San Francisco Bay Area detained immigrants after vehicle stops based on supervisors' heart reactions in Microsoft Teams chats rather than formal warrants.",
+    "word_count": 252,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "ICE Agents Relied on Heart Emojis for Bay Area Arrests",
+      "Court Testimony Exposes Unusual ICE Approval Method",
+      "Microsoft Teams Reactions Used Instead of Warrants"
+    ],
+    "visual_keywords": [
+      "ICE officers",
+      "Microsoft Teams chat",
+      "San Francisco Bay Area",
+      "courtroom testimony",
+      "immigration enforcement"
+    ]
+  }
+}
