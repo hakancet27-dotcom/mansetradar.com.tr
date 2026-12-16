@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:democrats-propose-ai-data-center-energy-tax_20261216",
+    "slug": "democrats-propose-ai-data-center-energy-tax_20261216",
+    "title": "Democrats Propose AI Data Center Tax to Offset Rising Utility Costs",
+    "summary": "Democratic lawmakers have introduced legislation to tax energy-intensive AI data centers, aiming to generate over $440 billion in revenue to support American families and offset rising utility bills.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "16.12.2026 21:00",
+    "date_iso": "2026-12-16",
+    "published_at": "2026-12-16T21:00:38+03:00",
+    "url": "/news/articles/2026/12/democrats-propose-ai-data-center-energy-tax_20261216/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/democrats-propose-ai-data-center-energy-tax_20261216/",
+    "detail_json_url": "/data/details/news/articles/2026/12/democrats-propose-ai-data-center-energy-tax_20261216.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/democrats-propose-ai-data-center-energy-tax_20261216.webp",
+    "image_alt": "Server racks inside a large modern data center next to electric power grid infrastructure.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/democrats-propose-ai-data-center-energy-tax_20261216.webp",
+      "alt": "Server racks inside a large modern data center next to electric power grid infrastructure."
+    },
+    "source_name": "Home - CBSNews.com",
+    "source_url": "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/",
+    "tags": [
+      "AI Data Centers",
+      "Elizabeth Warren",
+      "Tax AI Data Centers Act",
+      "Energy Costs",
+      "Technology Policy"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Lawmakers Target Energy-Intensive Facilities With Progressive Electricity Tax</h2> <p>Democratic Senators Elizabeth Warren of Massachusetts and Lisa Blunt Rochester of Delaware, alongside Representative Brad Schneider of Illinois, introduced the Tax AI Data Centers Act on Tuesday. The proposed legislation imposes a 10-cent or 20-cent tax on every kilowatt-hour of electricity consumed by large artificial intelligence data centers. Designed as a progressive tax, the rate increases based on facility size and overall power consumption, ensuring that hyperscale operations carrying heavy energy loads pay proportionally more.</p> <p>The surge in power consumption from massive data centers has placed significant strain on regional electrical grids, contributing to higher utility bills for nearby households. Under the proposed system, utility companies will be required to report electricity consumption data directly to the Treasury Department to enforce compliance. The bill also incorporates annual inflation adjustments to prevent the tax rate per kilowatt-hour from eroding over time.</p> <h2>Core Requirements and Targeted Exemptions Within the Legislation</h2> <ul> <li>Imposes a progressive tax of 10 to 20 cents per kilowatt-hour on electricity used by large AI data centers.</li> <li>Exempts facility operations owned by higher education institutions, federally funded research centers, governments, and tribes.</li> <li>Requires utility providers to report large data center electricity usage directly to the Treasury Department for compliance.</li> </ul> <h2>Revenue Projections and Economic Impact on American Families</h2> <p>An analysis by the Yale Budget Lab estimates that the legislation would generate more than $440 billion over a 10-year period. In its first year of implementation alone, the tax is projected to bring in $24.8 billion, with revenues expanding annually as new planned data centers begin operating across the country.</p> <p>Lawmakers intend to direct the collected revenue toward supporting working families and mitigating the adverse societal impacts of artificial intelligence, including potential job displacement. Senator Warren stated that the bill aims to ensure the financial gains from AI advancement benefit everyone rather than a wealthy few, while Senator Blunt Rochester emphasized that technological progress must not come at the direct expense of household energy budgets.</p>",
+    "meta_title": "Democrats Move to Tax Energy-Hungry AI Data Centers",
+    "meta_description": "Democratic lawmakers introduce the Tax AI Data Centers Act, proposing an electricity tax to generate over $440 billion for workers and families.",
+    "spot": "Democratic lawmakers have introduced legislation to tax energy-intensive AI data centers, aiming to generate over $440 billion in revenue to support American families and offset rising utility bills.",
+    "word_count": 332,
+    "reading_time_minutes": 2,
+    "discover_titles": [
+      "Democrats Plan New Energy Tax on Massive AI Data Centers",
+      "How a Proposed AI Energy Tax Could Raise $440 Billion",
+      "Rising Power Bills Drive Senate Effort to Tax AI Data Centers"
+    ],
+    "visual_keywords": [
+      "data center server racks",
+      "electric power grid transmission towers",
+      "United States Capitol building",
+      "technology infrastructure"
+    ]
+  }
+}

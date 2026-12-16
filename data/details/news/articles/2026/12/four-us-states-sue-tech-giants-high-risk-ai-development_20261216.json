@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:four-us-states-sue-tech-giants-high-risk-ai-development_20261216",
+    "slug": "four-us-states-sue-tech-giants-high-risk-ai-development_20261216",
+    "title": "Four US States Sue Tech Giants to Halt High-Risk Artificial Intelligence Development",
+    "summary": "A bipartisan coalition of four state attorneys general has filed a lawsuit in federal court against leading U.S. and Chinese technology companies, seeking an injunction to halt the development of high-risk artificial intelligence models until independent sa...",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "16.12.2026 21:00",
+    "date_iso": "2026-12-16",
+    "published_at": "2026-12-16T21:00:59+03:00",
+    "url": "/news/articles/2026/12/four-us-states-sue-tech-giants-high-risk-ai-development_20261216/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/four-us-states-sue-tech-giants-high-risk-ai-development_20261216/",
+    "detail_json_url": "/data/details/news/articles/2026/12/four-us-states-sue-tech-giants-high-risk-ai-development_20261216.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/four-us-states-sue-tech-giants-high-risk-ai-development_20261216.webp",
+    "image_alt": "Illustration depicting legal action against artificial intelligence development firms.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/four-us-states-sue-tech-giants-high-risk-ai-development_20261216.webp",
+      "alt": "Illustration depicting legal action against artificial intelligence development firms."
+    },
+    "source_name": "Home - CBSNews.com",
+    "source_url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+    "tags": [
+      "Artificial Intelligence",
+      "Lawsuit",
+      "OpenAI",
+      "Google",
+      "Meta",
+      "AI Safety"
+    ],
+    "quality_score": 100,
+    "review_status": "published",
+    "content_html": "<h2>State Attorneys General File Suit Against Leading AI Developers</h2> <p>A bipartisan group of four state attorneys general filed a federal lawsuit in the U.S. District Court in Rhode Island on Wednesday, targeting major technology firms over the creation of high-risk artificial intelligence models. The legal action, brought by the attorneys general of Kentucky, New Hampshire, New Mexico, and Rhode Island, names U.S. developers Anthropic, Google and parent company Alphabet, Meta, OpenAI, and SpaceX, alongside Chinese entities Alibaba, DeepSeek, Moonshot AI, and Z.ai. The plaintiffs claim that these companies are developing inherently dangerous technology that lacks effective safety guardrails, heightening risks of cyberattacks, system breaches, and loss of human control.</p> <p>The lawsuit alleges that the unmanaged advancement of these systems directly threatens state agencies, critical infrastructure, and local residents. In their filing, the state prosecutors warned that the defendants themselves have estimated the risk of a mass catastrophe resulting from advanced AI to be between 10% and 25%. The states are asking the federal court to issue an order pausing the development and deployment of high-risk models until a third-party monitoring system can formally verify their safety.</p> <h2>Core Claims and Legal Demands in the AI Lawsuit</h2> <ul> <li><strong>Defendants Targeted:</strong> The lawsuit names major U.S. firms including OpenAI, Meta, Anthropic, SpaceX, and Google alongside Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai.</li> <li><strong>Key Legal Remedy:</strong> Prosecutors are seeking a court order to halt the development and release of dangerous AI systems pending independent third-party safety verifications.</li> <li><strong>Identified Hazards:</strong> The filing highlights immediate threats to state infrastructure, public safety, and agency security from potential cyberattacks and unmanaged AI behaviors.</li> </ul> <h2>Absence of Federal Standards Drives State Legal Intervention</h2> <p>New Mexico Attorney General Raúl Torrez highlighted that state officials were compelled to act because comprehensive safety regulations have not been enacted at the federal level. Torrez explained that the states are requesting federal judicial intervention to set independent, enforceable standards to ensure that frontier AI research prioritizes public safety. Rhode Island Attorney General Peter Neronha similarly emphasized that the rapid pace of the global AI race creates immediate societal dangers, arguing that tech companies have failed to implement effective controls despite publicly recognizing the potential risks.</p> <p>In response to the lawsuit, a spokesperson for OpenAI noted that the company has implemented several safety measures, including strengthening internal testing environments for AI models and inviting independent experts to evaluate developments inside its laboratories. The remaining tech companies named in the complaint did not immediately respond to requests for comment following the filing.</p>",
+    "meta_title": "4 States Sue OpenAI, Google, Meta Over High-Risk AI Safety",
+    "meta_description": "Four state attorneys general filed a federal lawsuit against major US and Chinese AI firms, seeking to halt high-risk models until safety is verified.",
+    "spot": "A bipartisan coalition of four state attorneys general has filed a lawsuit in federal court against leading U.S. and Chinese technology companies, seeking an injunction to halt the development of high-risk artificial intelligence models until independent safety verifications are established.",
+    "word_count": 420,
+    "reading_time_minutes": 2,
+    "discover_titles": [
+      "Four US States File Federal Lawsuit to Pause High-Risk AI Models",
+      "State AGs Sue Tech Giants Alleging Dangerous AI Technology Without Safety...",
+      "US and Chinese Tech Firms Face Landmark Lawsuit Over AI Safety Risks"
+    ],
+    "visual_keywords": [
+      "artificial intelligence safety lawsuit",
+      "federal courtroom AI litigation",
+      "technology regulations artificial intelligence"
+    ]
+  }
+}
