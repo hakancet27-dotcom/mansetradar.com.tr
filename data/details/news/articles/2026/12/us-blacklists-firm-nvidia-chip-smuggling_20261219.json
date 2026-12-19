@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:us-blacklists-firm-nvidia-chip-smuggling_20261219",
+    "slug": "us-blacklists-firm-nvidia-chip-smuggling_20261219",
+    "title": "U.S. Blacklists Taiwanese Firm Linked to Massive Nvidia Chip Smuggling",
+    "summary": "The U.S. Department of Commerce has added Taiwan-based Long Wins Ltd. to its trade blacklist, six months after a State Department cable identified the company as the hub of an alleged $200 million Nvidia chip smuggling network channeling vital AI technology...",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "20.12.2026 01:12",
+    "date_iso": "2026-12-20",
+    "published_at": "2026-12-20T01:12:14+03:00",
+    "url": "/news/articles/2026/12/us-blacklists-firm-nvidia-chip-smuggling_20261219/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/us-blacklists-firm-nvidia-chip-smuggling_20261219/",
+    "detail_json_url": "/data/details/news/articles/2026/12/us-blacklists-firm-nvidia-chip-smuggling_20261219.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/us-blacklists-firm-nvidia-chip-smuggling_20261219.webp",
+    "image_alt": "Advanced computer processors and server hardware inside a modern data center.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/us-blacklists-firm-nvidia-chip-smuggling_20261219.webp",
+      "alt": "Advanced computer processors and server hardware inside a modern data center."
+    },
+    "source_name": "Home - CBSNews.com",
+    "source_url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+    "tags": [
+      "Nvidia",
+      "Semiconductors",
+      "Export Controls",
+      "Commerce Department",
+      "Taiwan"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Diplomats Sound Alarms Over Industrial Scale Chip Diversion</h2> <p>The U.S. Department of Commerce added Long Wins Ltd. to its Entity List on Friday, coming just one day after Commerce Secretary Howard Lutnick faced rigorous questioning regarding the agency's failure to penalize companies accused of helping China acquire pivotal artificial intelligence technology. CBS News previously reported the existence of a diplomatic cable sent by American Institute in Taiwan officials, warning the U.S. government about rampant chip diversion.</p> <p>The memo outlined systemic, industrial-scale smuggling operations amounting to billions of dollars, driven by perceived enforcement gaps within the Commerce Department. According to the diplomatic cable, Long Wins sat at the center of the largest identified network, accounting for over $200 million in diversions that included cutting-edge products like the Nvidia Blackwell Ultra, which has never been legal to export to China.</p> <h2>Details of the Taiwanese Smuggling Investigation</h2> <ul> <li>Taiwanese prosecutors in Keelung indicted nine individuals in August following a criminal investigation that initially began as a drug probe by the Taiwan Coast Guard.</li> <li>Investigators discovered 50 high-powered Nvidia servers inside raided warehouses after finding suspects driving luxury cars and paying cash for upscale properties.</li> <li>The smuggling ring allegedly used an approved Nvidia buyer, Flying Tiger Technology, to order 130 B300 servers using a sham data center lease and false end-user statements.</li> </ul> <h2>Political Fallout and Commerce Department Scrutiny</h2> <p>During a Senate hearing on Thursday, Secretary Lutnick defended the Commerce Department's oversight, asserting that the intelligence detailed in the diplomatic cable was actually developed by internal investigators, which he framed as evidence of agency diligence. However, Lutnick did not address criticisms that agency leadership had previously failed to act swiftly on those exact concerns, maintaining during the session that adding companies to the federal blacklist falls outside his direct ministerial responsibilities.</p> <p>The unfolding case highlights ongoing challenges in enforcing export controls on advanced semiconductors designed for artificial intelligence. With high-end hardware remaining strictly prohibited from reaching restricted markets, investigators and diplomats continue to expose complex illicit networks operating across international borders to bypass federal restrictions.</p>",
+    "meta_title": "U.S. Blacklists Firm Linked to $200M Nvidia Chip Smuggling Ring",
+    "meta_description": "The U.S. Commerce Department added Long Wins Ltd. to its trade blacklist following diplomatic warnings over a massive Nvidia AI chip smuggling network.",
+    "spot": "The U.S. Department of Commerce has added Taiwan-based Long Wins Ltd. to its trade blacklist, six months after a State Department cable identified the company as the hub of an alleged $200 million Nvidia chip smuggling network channeling vital AI technology to China.",
+    "word_count": 341,
+    "reading_time_minutes": 2,
+    "discover_titles": [
+      "U.S. Blacklists Taiwanese Firm Over $200M Nvidia Chip Smuggling",
+      "Diplomats Sounded Alarms Before U.S. Blacklisted Chip Smuggling Hub",
+      "Commerce Department Targets Long Wins Ltd. Amid AI Export Scrutiny"
+    ],
+    "visual_keywords": [
+      "microchips",
+      "Nvidia server",
+      "U.S. Department of Commerce",
+      "cargo port Taiwan",
+      "server rack"
+    ]
+  }
+}
