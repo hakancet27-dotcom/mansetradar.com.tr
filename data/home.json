@@ -3,7 +3,7 @@
     "site": "mansetradar.com.tr",
     "site_url": "https://mansetradar.com.tr",
     "generated_at": "2026-12-21T00:00:00+00:00",
-    "article_count": 5136,
+    "article_count": 5137,
     "schema_version": 2
   },
   "hero": [
@@ -799,6 +799,45 @@
     }
   ],
   "latest": [
+    {
+      "id": "nachrichten/artikel/2026/12:serbien-explosion-sprengstofffabrik-russland-gru_20261221",
+      "slug": "serbien-explosion-sprengstofffabrik-russland-gru_20261221",
+      "title": "US-Geheimdienste vermuten russischen GRU hinter Explosion in serbischer Sprengstofffabrik",
+      "summary": "Nach der katastrophalen Detonation in der serbischen Sprengstofffabrik 'Prva Iskra' in Baric unweit von Belgrad sehen US-Geheimdienste den russischen Militärgeheimdienst GRU als Drahtzieher. Die Explosion am 12. Dezember 2026 forderte 16 Menschenleben und t...",
+      "category": "Dünya",
+      "category_slug": "dunya",
+      "topic_slug": "dunya",
+      "topic_label": "Dünya",
+      "country": "Germany",
+      "language": "de",
+      "language_label": "German",
+      "section": "nachrichten/artikel",
+      "section_name": "Deutschland Nachrichten",
+      "url_prefix": "nachrichten/artikel/2026/12",
+      "date": "21.12.2026 19:17",
+      "date_iso": "2026-12-21",
+      "published_at": "2026-12-21T19:17:08+03:00",
+      "url": "/nachrichten/artikel/2026/12/serbien-explosion-sprengstofffabrik-russland-gru_20261221/",
+      "canonical_url": "https://mansetradar.com.tr/nachrichten/artikel/2026/12/serbien-explosion-sprengstofffabrik-russland-gru_20261221/",
+      "detail_json_url": "/data/details/nachrichten/artikel/2026/12/serbien-explosion-sprengstofffabrik-russland-gru_20261221.json",
+      "image_url": "https://mansetradar.com.tr/nachrichten/artikel/2026/12/images/serbien-explosion-sprengstofffabrik-russland-gru_20261221.webp",
+      "image_alt": "Zerstörte Gebäude der Sprengstofffabrik Prva Iskra nach der Explosion in Baric bei Belgrad.",
+      "image": {
+        "url": "https://mansetradar.com.tr/nachrichten/artikel/2026/12/images/serbien-explosion-sprengstofffabrik-russland-gru_20261221.webp",
+        "alt": "Zerstörte Gebäude der Sprengstofffabrik Prva Iskra nach der Explosion in Baric bei Belgrad."
+      },
+      "source_name": "Deutsche Welle: DW.com Deutsch",
+      "source_url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf",
+      "tags": [
+        "Serbien",
+        "Russland",
+        "GRU",
+        "Sprengstofffabrik",
+        "Ukraine-Krieg"
+      ],
+      "quality_score": 86,
+      "review_status": "published"
+    },
     {
       "id": "articles/2026/12:izlandada-kutup-ayisi-alarmi-baskent-yakinlarinda-iki-ayi-vuruldu_20261221",
       "slug": "izlandada-kutup-ayisi-alarmi-baskent-yakinlarinda-iki-ayi-vuruldu_20261221",
@@ -3105,45 +3144,6 @@
         "Kayak",
         "Tavşan",
         "Abdulkadir Bülbül"
-      ],
-      "quality_score": 86,
-      "review_status": "published"
-    },
-    {
-      "id": "articles/2026/12:yavru-makak-punchin-olumu-bilimsel-gercekler_20261220",
-      "slug": "yavru-makak-punchin-olumu-bilimsel-gercekler_20261220",
-      "title": "Sosyal medyada fenomen olan yavru makağın trajik ölümü",
-      "summary": "Annesi tarafından terk edildikten sonra peluş oyuncağına sarıldığı videolarla sosyal medyada viral olan yavru Japon makağı Punch, 11 Aralık 2026'da parazit enfeksiyonu nedeniyle öldü. Uzmanlar, erken yaşam stresinin primatlarda doğrudan erken ölümle bağlant...",
-      "category": "Dünya",
-      "category_slug": "dunya",
-      "topic_slug": "dunya",
-      "topic_label": "Dünya",
-      "country": "Turkey",
-      "language": "tr",
-      "language_label": "Turkish",
-      "section": "articles",
-      "section_name": "Haberler",
-      "url_prefix": "articles/2026/12",
-      "date": "20.12.2026 15:03",
-      "date_iso": "2026-12-20",
-      "published_at": "2026-12-20T15:03:34+03:00",
-      "url": "/articles/2026/12/yavru-makak-punchin-olumu-bilimsel-gercekler_20261220/",
-      "canonical_url": "https://mansetradar.com.tr/articles/2026/12/yavru-makak-punchin-olumu-bilimsel-gercekler_20261220/",
-      "detail_json_url": "/data/details/articles/2026/12/yavru-makak-punchin-olumu-bilimsel-gercekler_20261220.json",
-      "image_url": "https://mansetradar.com.tr/articles/2026/12/images/yavru-makak-punchin-olumu-bilimsel-gercekler_20261220.webp",
-      "image_alt": "Peluş oyuncağına sarılan yavru Japon makağı Punch",
-      "image": {
-        "url": "https://mansetradar.com.tr/articles/2026/12/images/yavru-makak-punchin-olumu-bilimsel-gercekler_20261220.webp",
-        "alt": "Peluş oyuncağına sarılan yavru Japon makağı Punch"
-      },
-      "source_name": "Milliyet",
-      "source_url": "https://www.milliyet.com.tr/dunya/uzmanlardan-punchin-olumu-icin-sarsici-tespit-basindan-beri-olume-mahkumdu-7725607",
-      "tags": [
-        "Punch",
-        "Japon Makağı",
-        "Tokyo Hayvanat Bahçesi",
-        "Hayvan Hakları",
-        "Dünya Haberleri"
       ],
       "quality_score": 86,
       "review_status": "published"
