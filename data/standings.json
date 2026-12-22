@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T01:49:02.298Z",
+  "updatedAt": "2026-12-22T02:28:39.769Z",
   "source": "Maçkolik arşiv/HTML scrape/football-data.org/Wikipedia/API-FOOTBALL/TheSportsDB",
   "defaultLeagueId": "super-lig",
   "leagues": [
     {
       "id": "super-lig",
       "name": "Süper Lig",
-      "updatedAt": "2026-12-21T01:49:02.298Z",
+      "updatedAt": "2026-12-22T02:28:39.769Z",
       "source": "TFF / Resmi Canlı Veri",
       "table": [
         {
@@ -40,14 +40,14 @@
         {
           "position": 3,
           "team": "Trabzonspor",
-          "played": 15,
+          "played": 16,
           "won": 11,
           "draw": 1,
-          "lost": 3,
+          "lost": 4,
           "goalsFor": 32,
-          "goalsAgainst": 11,
+          "goalsAgainst": 12,
           "points": 34,
-          "goalDifference": 21,
+          "goalDifference": 20,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "form": []
         },
@@ -67,6 +67,20 @@
         },
         {
           "position": 5,
+          "team": "Kocaelispor",
+          "played": 16,
+          "won": 9,
+          "draw": 3,
+          "lost": 4,
+          "goalsFor": 21,
+          "goalsAgainst": 14,
+          "points": 30,
+          "goalDifference": 7,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+          "form": []
+        },
+        {
+          "position": 6,
           "team": "Fenerbahçe",
           "played": 16,
           "won": 8,
@@ -80,7 +94,7 @@
           "form": []
         },
         {
-          "position": 6,
+          "position": 7,
           "team": "Kasımpaşa",
           "played": 16,
           "won": 7,
@@ -91,20 +105,6 @@
           "points": 28,
           "goalDifference": 7,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-          "form": []
-        },
-        {
-          "position": 7,
-          "team": "Kocaelispor",
-          "played": 15,
-          "won": 8,
-          "draw": 3,
-          "lost": 4,
-          "goalsFor": 20,
-          "goalsAgainst": 14,
-          "points": 27,
-          "goalDifference": 6,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
           "form": []
         },
         {
@@ -269,7 +269,7 @@
     {
       "id": "premier-league",
       "name": "Premier League",
-      "updatedAt": "2026-12-21T01:49:02.298Z",
+      "updatedAt": "2026-12-22T02:28:39.769Z",
       "source": "Premier League Resmi Veri",
       "table": [
         {
@@ -358,6 +358,20 @@
         },
         {
           "position": 7,
+          "team": "Aston Villa",
+          "played": 16,
+          "won": 6,
+          "draw": 7,
+          "lost": 3,
+          "goalsFor": 29,
+          "goalsAgainst": 23,
+          "points": 25,
+          "goalDifference": 6,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "form": []
+        },
+        {
+          "position": 8,
           "team": "Newcastle United",
           "played": 16,
           "won": 7,
@@ -371,7 +385,7 @@
           "form": []
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "Hull City",
           "played": 16,
           "won": 6,
@@ -385,21 +399,21 @@
           "form": []
         },
         {
-          "position": 9,
+          "position": 10,
           "team": "Chelsea",
-          "played": 15,
+          "played": 16,
           "won": 7,
           "draw": 2,
-          "lost": 6,
+          "lost": 7,
           "goalsFor": 30,
-          "goalsAgainst": 27,
+          "goalsAgainst": 29,
           "points": 23,
-          "goalDifference": 3,
+          "goalDifference": 1,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "form": []
         },
         {
-          "position": 10,
+          "position": 11,
           "team": "AFC Bournemouth",
           "played": 16,
           "won": 6,
@@ -410,20 +424,6 @@
           "points": 23,
           "goalDifference": 0,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "form": []
-        },
-        {
-          "position": 11,
-          "team": "Aston Villa",
-          "played": 15,
-          "won": 5,
-          "draw": 7,
-          "lost": 3,
-          "goalsFor": 27,
-          "goalsAgainst": 23,
-          "points": 22,
-          "goalDifference": 4,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "form": []
         },
         {
@@ -560,7 +560,7 @@
     {
       "id": "la-liga",
       "name": "La Liga",
-      "updatedAt": "2026-12-21T01:49:02.298Z",
+      "updatedAt": "2026-12-22T02:28:39.769Z",
       "source": "La Liga Resmi Veri",
       "table": [
         {
@@ -608,14 +608,14 @@
         {
           "position": 4,
           "team": "Real Betis",
-          "played": 16,
+          "played": 17,
           "won": 9,
           "draw": 4,
-          "lost": 3,
-          "goalsFor": 28,
-          "goalsAgainst": 23,
+          "lost": 4,
+          "goalsFor": 29,
+          "goalsAgainst": 25,
           "points": 31,
-          "goalDifference": 5,
+          "goalDifference": 4,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "form": []
         },
@@ -635,6 +635,20 @@
         },
         {
           "position": 6,
+          "team": "Athletic Club",
+          "played": 17,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "goalsFor": 28,
+          "goalsAgainst": 18,
+          "points": 27,
+          "goalDifference": 10,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "form": []
+        },
+        {
+          "position": 7,
           "team": "Villarreal",
           "played": 17,
           "won": 8,
@@ -648,7 +662,7 @@
           "form": []
         },
         {
-          "position": 7,
+          "position": 8,
           "team": "Real Sociedad",
           "played": 18,
           "won": 8,
@@ -659,20 +673,6 @@
           "points": 25,
           "goalDifference": -9,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "form": []
-        },
-        {
-          "position": 8,
-          "team": "Athletic Club",
-          "played": 16,
-          "won": 6,
-          "draw": 6,
-          "lost": 4,
-          "goalsFor": 26,
-          "goalsAgainst": 17,
-          "points": 24,
-          "goalDifference": 9,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "form": []
         },
         {
@@ -851,7 +851,7 @@
     {
       "id": "bundesliga",
       "name": "Bundesliga",
-      "updatedAt": "2026-12-21T01:49:02.298Z",
+      "updatedAt": "2026-12-22T02:28:39.769Z",
       "source": "Bundesliga Resmi Veri",
       "table": [
         {
@@ -1114,7 +1114,7 @@
     {
       "id": "serie-a",
       "name": "Serie A",
-      "updatedAt": "2026-12-21T01:49:02.298Z",
+      "updatedAt": "2026-12-22T02:28:39.769Z",
       "source": "Serie A Resmi Veri",
       "table": [
         {
@@ -1405,7 +1405,7 @@
     {
       "id": "ligue-1",
       "name": "Ligue 1",
-      "updatedAt": "2026-12-21T01:49:02.298Z",
+      "updatedAt": "2026-12-22T02:28:39.769Z",
       "source": "Ligue 1 Resmi Veri",
       "table": [
         {
@@ -1699,14 +1699,14 @@
     {
       "position": 3,
       "team": "Trabzonspor",
-      "played": 15,
+      "played": 16,
       "won": 11,
       "draw": 1,
-      "lost": 3,
+      "lost": 4,
       "goalsFor": 32,
-      "goalsAgainst": 11,
+      "goalsAgainst": 12,
       "points": 34,
-      "goalDifference": 21,
+      "goalDifference": 20,
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
       "form": []
     },
@@ -1726,6 +1726,20 @@
     },
     {
       "position": 5,
+      "team": "Kocaelispor",
+      "played": 16,
+      "won": 9,
+      "draw": 3,
+      "lost": 4,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "points": 30,
+      "goalDifference": 7,
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+      "form": []
+    },
+    {
+      "position": 6,
       "team": "Fenerbahçe",
       "played": 16,
       "won": 8,
@@ -1739,7 +1753,7 @@
       "form": []
     },
     {
-      "position": 6,
+      "position": 7,
       "team": "Kasımpaşa",
       "played": 16,
       "won": 7,
@@ -1750,20 +1764,6 @@
       "points": 28,
       "goalDifference": 7,
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-      "form": []
-    },
-    {
-      "position": 7,
-      "team": "Kocaelispor",
-      "played": 15,
-      "won": 8,
-      "draw": 3,
-      "lost": 4,
-      "goalsFor": 20,
-      "goalsAgainst": 14,
-      "points": 27,
-      "goalDifference": 6,
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
       "form": []
     },
     {
