@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:trump-noncommittal-chip-export-control-bill_20261222",
+    "slug": "trump-noncommittal-chip-export-control-bill_20261222",
+    "title": "Trump Noncommittal on Export Controls",
+    "summary": "President Donald Trump on Tuesday offered no commitment on whether he will sign the Export Controls Modernization Act, stating he is reviewing the legislation passed unanimously by Congress while expressing concern over potential impacts on chip company sto...",
+    "category": "Siyaset",
+    "category_slug": "siyaset",
+    "topic_slug": "siyaset",
+    "topic_label": "Siyaset",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "23.12.2026 02:52",
+    "date_iso": "2026-12-23",
+    "published_at": "2026-12-23T02:52:27+03:00",
+    "url": "/news/articles/2026/12/trump-noncommittal-chip-export-control-bill_20261222/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/trump-noncommittal-chip-export-control-bill_20261222/",
+    "detail_json_url": "/data/details/news/articles/2026/12/trump-noncommittal-chip-export-control-bill_20261222.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/trump-noncommittal-chip-export-control-bill_20261222.webp",
+    "image_alt": "President Donald Trump at Mar-a-Lago",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/trump-noncommittal-chip-export-control-bill_20261222.webp",
+      "alt": "President Donald Trump at Mar-a-Lago"
+    },
+    "source_name": "ABC News: Top Stories",
+    "source_url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+    "tags": [
+      "Donald Trump",
+      "Export Controls",
+      "Semiconductors",
+      "Congress",
+      "China"
+    ],
+    "quality_score": 76,
+    "review_status": "published",
+    "content_html": "<h2>Trump Weighs Export Controls Legislation at Mar-a-Lago</h2><p>President Donald Trump remained noncommittal on Tuesday regarding whether he will sign the chip export control package recently passed by Congress, stating only, \"We'll see, I'm looking at it now.\" Speaking at his Mar-a-Lago resort in Florida while awaiting the arrival of Israeli Prime Minister Gadi Eisenkot, Trump confirmed he had just received the legislation. When asked if the bill had reached the White House, he indicated it had newly arrived.</p><p>The legislation follows swift and unanimous action on Capitol Hill, where the House passed the Export Controls Modernization Act on Monday following a unanimous Senate vote on Sunday. However, Trump voiced specific reservations to the Wall Street Journal on Tuesday, noting that the measure could drive chip companies' stocks down substantially, which he argued is undesirable given domestic chip manufacturing efforts.</p><h2>Legislative Details of the Export Control Package</h2><ul><li>The bill establishes two performance-based tiers for chips: \"restricted,\" covering advanced processors like Nvidia's Blackwell, and \"covered,\" including older H200 chips.</li><li>The Commerce Department would be barred from issuing export licenses for restricted chips to companies inside China.</li><li>Export licenses for covered chips could be issued provided there is a 15-day prior notice given to Congress.</li></ul><h2>Balancing National Security and Semiconductor Markets</h2><p>The legislative push underscores a broader debate over how the United States should regulate semiconductor technology transfers to global competitors like China. Trump previously highlighted the delicate balance required in regulating chip exports, noting strong competing viewpoints among industry observers. While some argue against selling any semiconductor technology to China under any circumstances, others contend that cutting off sales entirely would simply accelerate China's domestic manufacturing capabilities and undermine the U.S. chip business.</p><p>Trump's measured approach reflects these competing economic and geopolitical priorities as the White House evaluates the newly delivered package. While lawmakers from both parties united to pass the framework establishing restricted and covered tiers, the administration must now weigh congressional intent against potential market volatility and long-term competitiveness in the global semiconductor landscape.</p>",
+    "meta_title": "Trump Noncommittal on Unanimous Chip Export Control Bill",
+    "meta_description": "President Donald Trump remains noncommittal on signing the unanimous chip export control package, citing potential market impacts on chip stocks.",
+    "spot": "President Donald Trump on Tuesday offered no commitment on whether he will sign the Export Controls Modernization Act, stating he is reviewing the legislation passed unanimously by Congress while expressing concern over potential impacts on chip company stocks.",
+    "word_count": 335,
+    "reading_time_minutes": 2,
+    "discover_titles": [
+      "Trump Addresses Unanimous Chip Export Bill",
+      "Export Control Package Awaits Trump's Signature",
+      "Trump Weighs Market Impact of Chip Bill"
+    ],
+    "visual_keywords": [
+      "Donald Trump",
+      "Mar-a-Lago",
+      "microchips",
+      "white house",
+      "export controls"
+    ]
+  }
+}

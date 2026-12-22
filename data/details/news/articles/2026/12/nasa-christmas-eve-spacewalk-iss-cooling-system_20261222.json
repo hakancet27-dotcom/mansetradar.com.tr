@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:nasa-christmas-eve-spacewalk-iss-cooling-system_20261222",
+    "slug": "nasa-christmas-eve-spacewalk-iss-cooling-system_20261222",
+    "title": "NASA Schedules Christmas Eve Spacewalk After ISS Cooling System Failure",
+    "summary": "NASA managers have ordered an emergency Christmas Eve spacewalk after an ammonia pump failure in one of the International Space Station's primary cooling systems. Astronauts Anil Menon and Joshua Kutryk will venture outside on Thursday to begin replacing th...",
+    "category": "Dünya",
+    "category_slug": "dunya",
+    "topic_slug": "dunya",
+    "topic_label": "Dünya",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "23.12.2026 02:53",
+    "date_iso": "2026-12-23",
+    "published_at": "2026-12-23T02:53:02+03:00",
+    "url": "/news/articles/2026/12/nasa-christmas-eve-spacewalk-iss-cooling-system_20261222/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/nasa-christmas-eve-spacewalk-iss-cooling-system_20261222/",
+    "detail_json_url": "/data/details/news/articles/2026/12/nasa-christmas-eve-spacewalk-iss-cooling-system_20261222.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/nasa-christmas-eve-spacewalk-iss-cooling-system_20261222.webp",
+    "image_alt": "The International Space Station in orbit as astronauts prepare for a repair spacewalk.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/nasa-christmas-eve-spacewalk-iss-cooling-system_20261222.webp",
+      "alt": "The International Space Station in orbit as astronauts prepare for a repair spacewalk."
+    },
+    "source_name": "Home - CBSNews.com",
+    "source_url": "https://www.cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair/",
+    "tags": [
+      "NASA",
+      "International Space Station",
+      "spacewalk",
+      "Anil Menon",
+      "Joshua Kutryk",
+      "ISS cooling system"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Emergency Spacewalk Ordered for Christmas Eve</h2><p>NASA managers ordered a high-stakes Christmas Eve spacewalk after an ammonia pump in one of the International Space Station's two primary cooling systems failed on Monday. The malfunction prompted immediate power downs across nonessential equipment to prevent critical laboratory hardware from overheating. NASA astronaut Anil Menon and Canadian crewmate Joshua Kutryk are scheduled to venture outside the orbiting lab complex Thursday morning to kick off a complex replacement procedure.</p><p>The critical maintenance work stems from a thermal control system loop malfunction that occurred when a remote power controller acting as a circuit breaker suddenly tripped following a voltage spike. Although ground control attempted to restart the failed pump, subsequent spin-up efforts completely failed, forcing leadership to prioritize a multi-spacewalk repair operation despite the upcoming holiday schedule.</p><h2>Critical Details of the ISS Pump Replacement</h2><ul><li>NASA astronaut Anil Menon and Canadian crewmate Joshua Kutryk will perform the spacewalk beginning Thursday morning.</li><li>At least two and possibly three spacewalks are required to remove the failed unit and install a 780-pound replacement spare.</li><li>Ground teams powered down nonessential equipment in the Harmony, Columbus, and Kibo modules to reduce cooling demands.</li></ul><h2>Historical Precedent and Ongoing Station Redundancy</h2><p>Restoring the lost system redundancy is an urgent priority for NASA managers, regardless of holiday interruptions. The thermal control system loop has a history of disrupting winter holidays; similar ammonia pump failures required three spacewalks to resolve in 2010 and two spacewalks in 2013. This upcoming mission marks the third time spacewalkers have faced the difficult task of replacing a failed ammonia pump module on the station.</p><p>Highlighting the impact on agency personnel, NASA Administrator Jared Isaacman noted on social media that the thermal control system issue would keep many teams busy through Christmas and the remainder of the year. Nonetheless, leadership expressed complete confidence in the ground support teams and the ISS crew to successfully troubleshoot and resolve the cooling system anomaly.</p>",
+    "meta_title": "NASA Schedules Christmas Eve Spacewalk for ISS Cooling System Repair",
+    "meta_description": "NASA orders a Christmas Eve spacewalk after an ammonia pump failure on the International Space Station, disrupting holiday plans for astronauts and ground",
+    "spot": "NASA managers have ordered an emergency Christmas Eve spacewalk after an ammonia pump failure in one of the International Space Station's primary cooling systems. Astronauts Anil Menon and Joshua Kutryk will venture outside on Thursday to begin replacing the 780-pound module.",
+    "word_count": 321,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "NASA Astronauts Gear Up for Unexpected Christmas Eve Spacewalk",
+      "ISS Cooling System Failure Triggers Emergency Spacewalk",
+      "Astronauts to Replace Failed Ammonia Pump on Christmas Eve"
+    ],
+    "visual_keywords": [
+      "International Space Station exterior",
+      "NASA astronauts spacewalk preparation",
+      "Earth orbit view from space station",
+      "mission control center Houston"
+    ]
+  }
+}
