@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:trump-hosts-eisenkot-mar-a-lago-nvidia-chips_20261223",
+    "slug": "trump-hosts-eisenkot-mar-a-lago-nvidia-chips_20261223",
+    "title": "Trump Hosts Mar-a-Lago Talks With Eisenkot",
+    "summary": "Donald Trump welcomed Eisenkot to Mar-a-Lago for their first meeting following Benjamin Netanyahu's ouster, while US defense officials uncovered Nvidia chips in Iranian drones targeting regional forces.",
+    "category": "Dünya",
+    "category_slug": "dunya",
+    "topic_slug": "dunya",
+    "topic_label": "Dünya",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "23.12.2026 17:56",
+    "date_iso": "2026-12-23",
+    "published_at": "2026-12-23T17:56:01+03:00",
+    "url": "/news/articles/2026/12/trump-hosts-eisenkot-mar-a-lago-nvidia-chips_20261223/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/trump-hosts-eisenkot-mar-a-lago-nvidia-chips_20261223/",
+    "detail_json_url": "/data/details/news/articles/2026/12/trump-hosts-eisenkot-mar-a-lago-nvidia-chips_20261223.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/trump-hosts-eisenkot-mar-a-lago-nvidia-chips_20261223.webp",
+    "image_alt": "Mar-a-Lago estate entrance during political meetings.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/trump-hosts-eisenkot-mar-a-lago-nvidia-chips_20261223.webp",
+      "alt": "Mar-a-Lago estate entrance during political meetings."
+    },
+    "source_name": "US news | The Guardian",
+    "source_url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+    "tags": [
+      "Donald Trump",
+      "Eisenkot",
+      "Nvidia",
+      "Iran",
+      "US Politics"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Mar-a-Lago Summit Following Netanyahu Ouster</h2><p>Former US leader Donald Trump welcomed Eisenkot to Mar-a-Lago for a high-profile meeting. This marked their first formal discussion since former Israeli leader Benjamin Netanyahu was ousted from power. Describing the encounter in exceptionally positive terms, Trump remarked that the meeting scored a 12 on a scale of zero to 10.</p><h2>Intelligence Findings on Advanced Microchips</h2><ul><li>US intelligence agencies discovered Nvidia chips inside Iranian-made drones that targeted American forces in the region over the preceding six months.</li><li>Defense officers and allies traced the components to middlemen who moved Jetson Orin and Jetson Thor chips to Iran via Southeast Asia and China throughout the year.</li><li>Russia and China also acquired AMD chips produced in the United States through similar secondary distribution routes across Southeast Asia.</li></ul><h2>Scrutiny Over Pending Technology Legislation</h2><p>The intelligence revelations regarding the diversion of sensitive microprocessors have introduced a new layer of complexity for legislative agendas in Washington. Trump noted that he would review pending chip legislation very carefully following the intelligence briefings. The discovery of advanced technology powering autonomous machines and robotics deployed against US assets underscores ongoing challenges in controlling the proliferation of dual-use semiconductor components.</p>",
+    "meta_title": "Trump Meets Eisenkot at Mar-a-Lago Amid Regional Tensions",
+    "meta_description": "Donald Trump welcomed Eisenkot to Mar-a-Lago for high-level talks, as US intelligence reports reveal advanced Nvidia chips inside Iranian-made drones.",
+    "spot": "Donald Trump welcomed Eisenkot to Mar-a-Lago for their first meeting following Benjamin Netanyahu's ouster, while US defense officials uncovered Nvidia chips in Iranian drones targeting regional forces.",
+    "word_count": 195,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "Trump Welcomes Eisenkot for Mar-a-Lago Talks",
+      "US Intelligence Finds Nvidia Chips in Iranian Drones",
+      "Trump Evaluates Chip Bill After Intelligence Briefing"
+    ],
+    "visual_keywords": [
+      "Donald Trump",
+      "Mar-a-Lago",
+      "microchips",
+      "drone technology"
+    ]
+  }
+}
