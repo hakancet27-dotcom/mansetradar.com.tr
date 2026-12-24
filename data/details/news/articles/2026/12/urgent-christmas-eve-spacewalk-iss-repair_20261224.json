@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:urgent-christmas-eve-spacewalk-iss-repair_20261224",
+    "slug": "urgent-christmas-eve-spacewalk-iss-repair_20261224",
+    "title": "Astronauts Begin Urgent Christmas Eve Spacewalk",
+    "summary": "Two astronauts floated outside the International Space Station on Thursday for an urgent Christmas Eve spacewalk to replace a failed ammonia pump that shut down a vital coolant loop.",
+    "category": "Dünya",
+    "category_slug": "dunya",
+    "topic_slug": "dunya",
+    "topic_label": "Dünya",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "24.12.2026 17:53",
+    "date_iso": "2026-12-24",
+    "published_at": "2026-12-24T17:53:53+03:00",
+    "url": "/news/articles/2026/12/urgent-christmas-eve-spacewalk-iss-repair_20261224/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/urgent-christmas-eve-spacewalk-iss-repair_20261224/",
+    "detail_json_url": "/data/details/news/articles/2026/12/urgent-christmas-eve-spacewalk-iss-repair_20261224.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/urgent-christmas-eve-spacewalk-iss-repair_20261224.webp",
+    "image_alt": "Astronauts performing an urgent spacewalk outside the International Space Station.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/urgent-christmas-eve-spacewalk-iss-repair_20261224.webp",
+      "alt": "Astronauts performing an urgent spacewalk outside the International Space Station."
+    },
+    "source_name": "Home - CBSNews.com",
+    "source_url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+    "tags": [
+      "ISS",
+      "Spacewalk",
+      "NASA",
+      "Space",
+      "Anil Menon"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Astronauts Launch Christmas Eve Station Repair</h2><p>Two astronauts floated outside the International Space Station on Thursday for an urgent Christmas Eve spacewalk. The mission marks the first of at least two scheduled spacewalks required to replace an ammonia pump that failed on Monday, shutting down one of two primary coolant loops used to keep laboratory electronics from overheating.</p><p>Floating in the station's outer airlock, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk switched their spacesuits to battery power at 7:22 a.m. EST. This officially kicked off the year's 10th spacewalk and the 287th since International Space Station assembly began in 1998. Menon is wearing a suit with red stripes identified as EV-1, while Kutryk is wearing an unmarked suit as EV-2.</p><h2>Critical Operations for Failed Coolant Pump</h2><ul><li>A circuit breaker upstream of the pump in external coolant loop B tripped Monday after the impeller stopped working at roughly 11,700 rpm.</li><li>Flight controllers attempted a restart, but the 780-pound ammonia coolant pump module refused to spin back up, prompting NASA to order contingency spacewalks.</li><li>Menon and Kutryk made their way to the failed pump module on the left side of the station's solar power truss to prepare it for removal.</li></ul><h2>History of Ammonia Pump Replacements</h2><p>Active cooling remains critical to ongoing space station operations, prompting NASA managers to order quick-response contingency spacewalks to restore lost redundancy as soon as possible. Although NASA does not categorize this specific excursion as an official emergency, it is treated as an urgent priority for station safety.</p><p>Thursday's extra-vehicular activity marks the third time in station history that spacewalkers have had to replace a failed 780-pound ammonia coolant pump module. Three separate spacewalks were previously required to complete the job in 2010, while two similar outings were necessary back in 2013 to address comparable hardware failures.</p>",
+    "meta_title": "Astronauts Begin Urgent Christmas Eve Spacewalk at ISS",
+    "meta_description": "NASA and CSA astronauts started an urgent Christmas Eve spacewalk at the International Space Station to replace a failed ammonia coolant pump.",
+    "spot": "Two astronauts floated outside the International Space Station on Thursday for an urgent Christmas Eve spacewalk to replace a failed ammonia pump that shut down a vital coolant loop.",
+    "word_count": 306,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "Astronauts Begin Urgent Christmas Eve Spacewalk at ISS",
+      "ISS Crew Fixes Failed Coolant Pump on Christmas Eve",
+      "NASA and CSA Spacewalkers Tackle Emergency Pump Swap"
+    ],
+    "visual_keywords": [
+      "International Space Station",
+      "spacewalk",
+      "NASA astronaut",
+      "space suit",
+      "orbiting laboratory"
+    ]
+  }
+}
