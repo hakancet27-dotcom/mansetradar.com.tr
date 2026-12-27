@@ -3,7 +3,7 @@
     "site": "mansetradar.com.tr",
     "site_url": "https://mansetradar.com.tr",
     "generated_at": "2026-12-27T00:00:00+00:00",
-    "article_count": 5503,
+    "article_count": 5504,
     "schema_version": 2
   },
   "hero": [
@@ -805,6 +805,45 @@
     }
   ],
   "latest": [
+    {
+      "id": "nachrichten/artikel/2026/12:wetter-jahreswechsel-regen-sturm-silvester-glättegefahr_20261227",
+      "slug": "wetter-jahreswechsel-regen-sturm-silvester-glättegefahr_20261227",
+      "title": "Wetter zum Jahreswechsel: Sturmtiefs bringen Regen, Wind und kühle Silvesternacht",
+      "summary": "Die letzte Woche des Jahres gestaltet sich in Deutschland äußerst wechselhaft, nass und stürmisch. Ein atlantisches Tief sorgt zunächst für milde Temperaturen, bevor pünktlich zum Jahreswechsel spürbar kältere Luftmassen einströmen.",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "topic_slug": "gundem",
+      "topic_label": "Gündem",
+      "country": "Germany",
+      "language": "de",
+      "language_label": "German",
+      "section": "nachrichten/artikel",
+      "section_name": "Deutschland Nachrichten",
+      "url_prefix": "nachrichten/artikel/2026/12",
+      "date": "27.12.2026 17:01",
+      "date_iso": "2026-12-27",
+      "published_at": "2026-12-27T17:01:53+03:00",
+      "url": "/nachrichten/artikel/2026/12/wetter-jahreswechsel-regen-sturm-silvester-glättegefahr_20261227/",
+      "canonical_url": "https://mansetradar.com.tr/nachrichten/artikel/2026/12/wetter-jahreswechsel-regen-sturm-silvester-glättegefahr_20261227/",
+      "detail_json_url": "/data/details/nachrichten/artikel/2026/12/wetter-jahreswechsel-regen-sturm-silvester-glättegefahr_20261227.json",
+      "image_url": "https://mansetradar.com.tr/nachrichten/artikel/2026/12/images/wetter-jahreswechsel-regen-sturm-silvester-glättegefahr_20261227.webp",
+      "image_alt": "Nasses und windiges Wetter zum Jahreswechsel in Deutschland",
+      "image": {
+        "url": "https://mansetradar.com.tr/nachrichten/artikel/2026/12/images/wetter-jahreswechsel-regen-sturm-silvester-glättegefahr_20261227.webp",
+        "alt": "Nasses und windiges Wetter zum Jahreswechsel in Deutschland"
+      },
+      "source_name": "n-tv.de - Startseite",
+      "source_url": "https://www.n-tv.de/panorama/Planen-Sie-lieber-die-Regenjacke-als-den-Regenschirm-ein-id31681154.html",
+      "tags": [
+        "Wetter Deutschland",
+        "Silvesterwetter",
+        "Sturmtief",
+        "Wetterumschwung",
+        "Glättegefahr"
+      ],
+      "quality_score": 86,
+      "review_status": "published"
+    },
     {
       "id": "articles/2026/12:esenyurtta-binada-yangin-can-pazari_20261227",
       "slug": "esenyurtta-binada-yangin-can-pazari_20261227",
@@ -3125,45 +3164,6 @@
         "Brandenburg",
         "Polizei",
         "Kriminalität"
-      ],
-      "quality_score": 86,
-      "review_status": "published"
-    },
-    {
-      "id": "articles/2026/12:colun-ortasina-bakteri-serptiler-kumlari-sabitledi_20261226",
-      "slug": "colun-ortasina-bakteri-serptiler-kumlari-sabitledi_20261226",
-      "title": "Çölün ortasına bakteri serptiler: Kumları sabitleyip yeşertecek",
-      "summary": "Kuzeybatı Çin'deki Tengger Çölü'nde yürütülen yeni çalışmalarda, mavi-yeşil algler (siyanobakteriler) kullanılarak kum taneleri beton gibi sabitlendi. Shapotou Çöl Araştırmaları Deney İstasyonu'ndaki bilim insanları, toz formundaki mikrobiyal aşıyla kurak a...",
-      "category": "Teknoloji",
-      "category_slug": "teknoloji",
-      "topic_slug": "teknoloji",
-      "topic_label": "Teknoloji",
-      "country": "Turkey",
-      "language": "tr",
-      "language_label": "Turkish",
-      "section": "articles",
-      "section_name": "Haberler",
-      "url_prefix": "articles/2026/12",
-      "date": "26.12.2026 15:57",
-      "date_iso": "2026-12-26",
-      "published_at": "2026-12-26T15:57:04+03:00",
-      "url": "/articles/2026/12/colun-ortasina-bakteri-serptiler-kumlari-sabitledi_20261226/",
-      "canonical_url": "https://mansetradar.com.tr/articles/2026/12/colun-ortasina-bakteri-serptiler-kumlari-sabitledi_20261226/",
-      "detail_json_url": "/data/details/articles/2026/12/colun-ortasina-bakteri-serptiler-kumlari-sabitledi_20261226.json",
-      "image_url": "https://mansetradar.com.tr/articles/2026/12/images/colun-ortasina-bakteri-serptiler-kumlari-sabitledi_20261226.webp",
-      "image_alt": "Çöl kumlarını sabitleyen siyanobakteri uygulaması",
-      "image": {
-        "url": "https://mansetradar.com.tr/articles/2026/12/images/colun-ortasina-bakteri-serptiler-kumlari-sabitledi_20261226.webp",
-        "alt": "Çöl kumlarını sabitleyen siyanobakteri uygulaması"
-      },
-      "source_name": "SABAH",
-      "source_url": "https://www.sabah.com.tr/yasam/colun-ortasina-serptiler-kumlar-beton-gibi-oldu-kumlari-sabitleyip-yesertmeye-basladi-7730067",
-      "tags": [
-        "çöl",
-        "bakteri",
-        "siyanobakteri",
-        "çevre",
-        "teknoloji"
       ],
       "quality_score": 86,
       "review_status": "published"
