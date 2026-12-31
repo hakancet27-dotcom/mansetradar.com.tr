@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "site": "mansetradar.com.tr",
+    "site_url": "https://mansetradar.com.tr",
+    "schema_version": 2,
+    "type": "article_detail"
+  },
+  "article": {
+    "id": "news/articles/2026/12:export-controls-modernization-act-set-to-become-law_20261231",
+    "slug": "export-controls-modernization-act-set-to-become-law_20261231",
+    "title": "Export Controls Modernization Act Set to Become Law",
+    "summary": "A landmark bill barring sales of advanced artificial intelligence chips to China and other U.S. rivals is set to become law on Friday without President Trump's signature, following unanimous congressional approval prompted by rising national security concerns.",
+    "category": "Teknoloji",
+    "category_slug": "teknoloji",
+    "topic_slug": "teknoloji",
+    "topic_label": "Teknoloji",
+    "country": "USA",
+    "language": "en",
+    "language_label": "English",
+    "section": "news/articles",
+    "section_name": "US News",
+    "url_prefix": "news/articles/2026/12",
+    "date": "31.12.2026 18:19",
+    "date_iso": "2026-12-31",
+    "published_at": "2026-12-31T18:19:51+03:00",
+    "url": "/news/articles/2026/12/export-controls-modernization-act-set-to-become-law_20261231/",
+    "canonical_url": "https://mansetradar.com.tr/news/articles/2026/12/export-controls-modernization-act-set-to-become-law_20261231/",
+    "detail_json_url": "/data/details/news/articles/2026/12/export-controls-modernization-act-set-to-become-law_20261231.json",
+    "image_url": "https://mansetradar.com.tr/news/articles/2026/12/images/export-controls-modernization-act-set-to-become-law_20261231.webp",
+    "image_alt": "Advanced computer microchips on a circuit board representing semiconductor export controls.",
+    "image": {
+      "url": "https://mansetradar.com.tr/news/articles/2026/12/images/export-controls-modernization-act-set-to-become-law_20261231.webp",
+      "alt": "Advanced computer microchips on a circuit board representing semiconductor export controls."
+    },
+    "source_name": "Home - CBSNews.com",
+    "source_url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+    "tags": [
+      "Export Controls Modernization Act",
+      "Nvidia",
+      "Artificial Intelligence",
+      "China",
+      "United States Congress"
+    ],
+    "quality_score": 86,
+    "review_status": "published",
+    "content_html": "<h2>Bypassing Presidential Signature on AI Legislation</h2><p>The Export Controls Modernization Act of 2026, designated as ECMA, is scheduled to become law on January 1 without the signature of President Donald Trump. Although Mr. Trump criticized the legislation as a dangerous and unnecessary act in a Truth Social post on December 27, the bill's legislative timing allows it to take effect automatically. Both chambers of Congress unanimously passed the measure in December as lawmakers scrambled to address urgent national security vulnerabilities following revelations that advanced Nvidia chips had reached China.</p><h2>Core Provisions of the New Chip Law</h2><ul><li>Mandates the Commerce Department's Bureau of Industry and Security to prohibit export licenses for advanced AI processors to China and other countries of concern, including Belarus, Cuba, Iran, North Korea, and Russia.</li><li>Allows certain less advanced processors, such as Nvidia's H200 chip, to remain eligible for sale to Chinese companies under specific regulatory guidelines.</li><li>Requires the BIS to issue final oversight rules regarding remote access to advanced computing capacity by Chinese and certain foreign customers.</li></ul><h2>Broader Context and Enforcement Challenges</h2><p>The legislation represents one of the most substantial overhauls of U.S. export control law since the Export Control Reform Act of 2018 was signed by Mr. Trump. Despite existing policy restrictions, recent corporate filings reviewed by CBS News indicated that Chinese companies successfully secured deals for advanced Blackwell chips, precipitating the legislative push. Concurrently, international legal actions have highlighted ongoing security vulnerabilities, including charges filed in Singapore against former Nvidia customer Megaspeed over allegations of illegally transferring servers containing older Nvidia technology.</p>",
+    "meta_title": "Export Controls Modernization Act Set to Become Law Without Trump",
+    "meta_description": "A bill blocking advanced AI chip sales to China and rivals will become law without President Trump's signature amid tightening national security controls.",
+    "spot": "A landmark bill barring sales of advanced artificial intelligence chips to China and other U.S. rivals is set to become law on Friday without President Trump's signature, following unanimous congressional approval prompted by rising national security concerns.",
+    "word_count": 259,
+    "reading_time_minutes": 1,
+    "discover_titles": [
+      "New Chip Law Set to Bypass Trump's Signature",
+      "Congress Tightens AI Chip Restrictions Against China",
+      "Export Controls Modernization Act Enters Force"
+    ],
+    "visual_keywords": [
+      "computer chips",
+      "US Capitol building",
+      "microprocessors",
+      "technology hardware"
+    ]
+  }
+}
