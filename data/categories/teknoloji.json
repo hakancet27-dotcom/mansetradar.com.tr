@@ -3,12 +3,52 @@
     "site": "mansetradar.com.tr",
     "site_url": "https://mansetradar.com.tr",
     "generated_at": "2027-01-01T00:00:00+00:00",
-    "article_count": 5765,
+    "article_count": 5786,
     "schema_version": 2,
     "category_slug": "teknoloji",
     "type": "category"
   },
   "articles": [
+    {
+      "id": "articles/2027/01:turkiyedeki-4700-yillik-batik-kesfi-nasayi-gecti_20270101",
+      "slug": "turkiyedeki-4700-yillik-batik-kesfi-nasayi-gecti_20270101",
+      "title": "Türkiye'deki 4700 yıllık batık keşfi NASA'yı geride bıraktı",
+      "summary": "BBC'nin derlediği 2026'nın en önemli bilimsel keşifleri listesinde, Antalya Kekova açıklarında bulunan 4 bin 700 yıllık gemi batığı ilk sırada yer alarak NASA'nın Artemis 2 görevini geride bıraktı.",
+      "category": "Teknoloji",
+      "category_slug": "teknoloji",
+      "topic_slug": "teknoloji",
+      "topic_label": "Teknoloji",
+      "country": "Turkey",
+      "language": "tr",
+      "language_label": "Turkish",
+      "section": "articles",
+      "section_name": "Haberler",
+      "url_prefix": "articles/2027/01",
+      "date": "01.01.2027 17:52",
+      "date_iso": "2027-01-01",
+      "published_at": "2027-01-01T17:52:52+03:00",
+      "url": "/articles/2027/01/turkiyedeki-4700-yillik-batik-kesfi-nasayi-gecti_20270101/",
+      "canonical_url": "https://mansetradar.com.tr/articles/2027/01/turkiyedeki-4700-yillik-batik-kesfi-nasayi-gecti_20270101/",
+      "detail_json_url": "/data/details/articles/2027/01/turkiyedeki-4700-yillik-batik-kesfi-nasayi-gecti_20270101.json",
+      "image_url": "https://mansetradar.com.tr/articles/2027/01/images/turkiyedeki-4700-yillik-batik-kesfi-nasayi-gecti_20270101.webp",
+      "image_alt": "Antalya Kekova açıklarında keşfedilen tarihi gemi batığına ait kalıntılar",
+      "image": {
+        "url": "https://mansetradar.com.tr/articles/2027/01/images/turkiyedeki-4700-yillik-batik-kesfi-nasayi-gecti_20270101.webp",
+        "alt": "Antalya Kekova açıklarında keşfedilen tarihi gemi batığına ait kalıntılar"
+      },
+      "source_name": "ntv.com.tr",
+      "source_url": "https://www.ntv.com.tr/turkiye/galeri-turkiyedeki-kesif-nasayi-gecti-zirveye-yerlesti-1758273",
+      "tags": [
+        "Türkiye",
+        "BBC",
+        "Arkeoloji",
+        "Antalya",
+        "Kekova",
+        "NASA"
+      ],
+      "quality_score": 76,
+      "review_status": "published"
+    },
     {
       "id": "articles/2026/12:milli-piyango-2027-yilbasi-karekod-bilet-sorgulama_20261231",
       "slug": "milli-piyango-2027-yilbasi-karekod-bilet-sorgulama_20261231",
