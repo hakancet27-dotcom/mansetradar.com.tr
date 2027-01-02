@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T13:38:41.669Z",
+  "updatedAt": "2027-01-02T16:50:14.906Z",
   "source": "Maçkolik arşiv/HTML scrape/football-data.org/Wikipedia/API-FOOTBALL/TheSportsDB",
   "defaultLeagueId": "super-lig",
   "leagues": [
     {
       "id": "super-lig",
       "name": "Süper Lig",
-      "updatedAt": "2027-01-02T13:38:41.669Z",
+      "updatedAt": "2027-01-02T16:50:14.906Z",
       "source": "TFF / Resmi Canlı Veri",
       "table": [
         {
@@ -269,7 +269,7 @@
     {
       "id": "premier-league",
       "name": "Premier League",
-      "updatedAt": "2027-01-02T13:38:41.669Z",
+      "updatedAt": "2027-01-02T16:50:14.906Z",
       "source": "Premier League Resmi Veri",
       "table": [
         {
@@ -288,6 +288,20 @@
         },
         {
           "position": 2,
+          "team": "Brighton & Hove Albion",
+          "played": 19,
+          "won": 11,
+          "draw": 4,
+          "lost": 4,
+          "goalsFor": 41,
+          "goalsAgainst": 14,
+          "points": 37,
+          "goalDifference": 27,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "form": []
+        },
+        {
+          "position": 3,
           "team": "Manchester City",
           "played": 18,
           "won": 10,
@@ -298,20 +312,6 @@
           "points": 35,
           "goalDifference": 12,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "form": []
-        },
-        {
-          "position": 3,
-          "team": "Brighton & Hove Albion",
-          "played": 18,
-          "won": 10,
-          "draw": 4,
-          "lost": 4,
-          "goalsFor": 37,
-          "goalsAgainst": 12,
-          "points": 34,
-          "goalDifference": 25,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "form": []
         },
         {
@@ -470,20 +470,6 @@
         },
         {
           "position": 15,
-          "team": "Manchester United",
-          "played": 18,
-          "won": 4,
-          "draw": 5,
-          "lost": 9,
-          "goalsFor": 25,
-          "goalsAgainst": 35,
-          "points": 17,
-          "goalDifference": -10,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "form": []
-        },
-        {
-          "position": 16,
           "team": "Sunderland",
           "played": 18,
           "won": 4,
@@ -494,6 +480,20 @@
           "points": 17,
           "goalDifference": -11,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "form": []
+        },
+        {
+          "position": 16,
+          "team": "Manchester United",
+          "played": 19,
+          "won": 4,
+          "draw": 5,
+          "lost": 10,
+          "goalsFor": 27,
+          "goalsAgainst": 39,
+          "points": 17,
+          "goalDifference": -12,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "form": []
         },
         {
@@ -560,7 +560,7 @@
     {
       "id": "la-liga",
       "name": "La Liga",
-      "updatedAt": "2027-01-02T13:38:41.669Z",
+      "updatedAt": "2027-01-02T16:50:14.906Z",
       "source": "La Liga Resmi Veri",
       "table": [
         {
@@ -594,14 +594,14 @@
         {
           "position": 3,
           "team": "Atlético Madrid",
-          "played": 18,
-          "won": 12,
+          "played": 19,
+          "won": 13,
           "draw": 2,
           "lost": 4,
-          "goalsFor": 39,
-          "goalsAgainst": 22,
-          "points": 38,
-          "goalDifference": 17,
+          "goalsFor": 41,
+          "goalsAgainst": 23,
+          "points": 41,
+          "goalDifference": 18,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "form": []
         },
@@ -706,14 +706,14 @@
         {
           "position": 11,
           "team": "Rayo Vallecano",
-          "played": 17,
+          "played": 18,
           "won": 6,
           "draw": 3,
-          "lost": 8,
-          "goalsFor": 21,
-          "goalsAgainst": 32,
+          "lost": 9,
+          "goalsFor": 22,
+          "goalsAgainst": 34,
           "points": 21,
-          "goalDifference": -11,
+          "goalDifference": -12,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "form": []
         },
@@ -851,7 +851,7 @@
     {
       "id": "bundesliga",
       "name": "Bundesliga",
-      "updatedAt": "2027-01-02T13:38:41.669Z",
+      "updatedAt": "2027-01-02T16:50:14.906Z",
       "source": "Bundesliga Resmi Veri",
       "table": [
         {
@@ -1114,20 +1114,20 @@
     {
       "id": "serie-a",
       "name": "Serie A",
-      "updatedAt": "2027-01-02T13:38:41.669Z",
+      "updatedAt": "2027-01-02T16:50:14.906Z",
       "source": "Serie A Resmi Veri",
       "table": [
         {
           "position": 1,
           "team": "Lazio",
-          "played": 16,
+          "played": 17,
           "won": 13,
           "draw": 3,
-          "lost": 0,
-          "goalsFor": 40,
-          "goalsAgainst": 15,
+          "lost": 1,
+          "goalsFor": 42,
+          "goalsAgainst": 20,
           "points": 42,
-          "goalDifference": 25,
+          "goalDifference": 22,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "form": []
         },
@@ -1245,6 +1245,20 @@
         },
         {
           "position": 10,
+          "team": "Torino",
+          "played": 17,
+          "won": 6,
+          "draw": 4,
+          "lost": 7,
+          "goalsFor": 24,
+          "goalsAgainst": 26,
+          "points": 22,
+          "goalDifference": -2,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "form": []
+        },
+        {
+          "position": 11,
           "team": "Napoli",
           "played": 16,
           "won": 5,
@@ -1258,7 +1272,7 @@
           "form": []
         },
         {
-          "position": 11,
+          "position": 12,
           "team": "Cagliari",
           "played": 17,
           "won": 6,
@@ -1269,20 +1283,6 @@
           "points": 20,
           "goalDifference": -10,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "form": []
-        },
-        {
-          "position": 12,
-          "team": "Torino",
-          "played": 16,
-          "won": 5,
-          "draw": 4,
-          "lost": 7,
-          "goalsFor": 22,
-          "goalsAgainst": 25,
-          "points": 19,
-          "goalDifference": -3,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "form": []
         },
         {
@@ -1329,6 +1329,20 @@
         },
         {
           "position": 16,
+          "team": "Fiorentina",
+          "played": 17,
+          "won": 4,
+          "draw": 3,
+          "lost": 10,
+          "goalsFor": 26,
+          "goalsAgainst": 36,
+          "points": 15,
+          "goalDifference": -10,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "form": []
+        },
+        {
+          "position": 17,
           "team": "Lecce",
           "played": 16,
           "won": 4,
@@ -1339,20 +1353,6 @@
           "points": 13,
           "goalDifference": -18,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "form": []
-        },
-        {
-          "position": 17,
-          "team": "Fiorentina",
-          "played": 16,
-          "won": 3,
-          "draw": 3,
-          "lost": 10,
-          "goalsFor": 21,
-          "goalsAgainst": 34,
-          "points": 12,
-          "goalDifference": -13,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "form": []
         },
         {
@@ -1371,20 +1371,6 @@
         },
         {
           "position": 19,
-          "team": "Venezia",
-          "played": 16,
-          "won": 3,
-          "draw": 2,
-          "lost": 11,
-          "goalsFor": 11,
-          "goalsAgainst": 28,
-          "points": 11,
-          "goalDifference": -17,
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "form": []
-        },
-        {
-          "position": 20,
           "team": "Parma",
           "played": 16,
           "won": 3,
@@ -1396,6 +1382,20 @@
           "goalDifference": -18,
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "form": []
+        },
+        {
+          "position": 20,
+          "team": "Venezia",
+          "played": 17,
+          "won": 3,
+          "draw": 2,
+          "lost": 12,
+          "goalsFor": 12,
+          "goalsAgainst": 30,
+          "points": 11,
+          "goalDifference": -18,
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "form": []
         }
       ],
       "fixtures": [],
@@ -1405,7 +1405,7 @@
     {
       "id": "ligue-1",
       "name": "Ligue 1",
-      "updatedAt": "2027-01-02T13:38:41.669Z",
+      "updatedAt": "2027-01-02T16:50:14.906Z",
       "source": "Ligue 1 Resmi Veri",
       "table": [
         {
